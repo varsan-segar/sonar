@@ -79,7 +79,7 @@ def main():
     pulse_analytics = pulse.process(verified_records)
 
     # 3. Generate Final JSON for Frontend
-    logger.info("Generating Next.js Case Study Output...")
+    logger.info("Generating Case Study Output...")
     studio.generate_case_study_data(verified_records, pulse_analytics)
     
     logger.info("Sonar pipeline completed successfully.")
