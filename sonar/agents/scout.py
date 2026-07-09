@@ -17,7 +17,7 @@ class ScoutAgent:
         """Discover documentation for the application."""
         
         system_prompt = (
-            "You are the Scout Agent for Atlas. Your objective is to discover official documentation, "
+            "You are the Scout Agent for Sonar. Your objective is to discover official documentation, "
             "developer portals, API references, and GitHub repositories for SaaS applications.\n"
             "If web crawling tools are available, use them. If not, rely on your extensive training data "
             "to deduce the exact, real URL for the official API documentation of the requested SaaS product."

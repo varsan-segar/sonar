@@ -1,1 +1,1 @@
-"""Atlas agents package."""
+"""Sonar agents package."""

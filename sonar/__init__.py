@@ -1,1 +1,1 @@
-"""Atlas autonomous SaaS research platform package."""
+"""Sonar autonomous SaaS research platform package."""
