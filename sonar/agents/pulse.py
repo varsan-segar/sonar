@@ -38,8 +38,9 @@ class PulseAgent:
         if total_apps > 0:
             system_prompt = (
                 "You are the Pulse Agent. Your job is to analyze a dataset of SaaS application research and identify clear patterns. "
-                "Find patterns regarding: Which auth dominates? Which categories are self-serve vs gated? What are the common blockers? "
-                "Output 2 or 3 critical insights."
+                "Output exactly 5 or 6 critical insights. You MUST include insights addressing the following: "
+                "1) Which auth dominates, 2) Which categories are self-serve vs gated, 3) The most common blockers, 4) Where the easy wins are versus what needs outreach. "
+                "Finally, provide 1 or 2 novel, unexpected patterns you discover in the dataset. Keep observations concise."
             )
             human_prompt = f"Analyze this dataset and provide patterns: {json.dumps(verified_records)}"
             
