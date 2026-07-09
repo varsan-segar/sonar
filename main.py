@@ -46,7 +46,8 @@ def main():
     for idx, app in enumerate(dataset, 1):
         app_name = app["name"]
         app_slug = app_name.lower().replace(" ", "-")
-        logger.info(f"Processing ({idx}/{len(dataset)}): {app_name}")
+        logger.info("-" * 60)
+        logger.info(f"▶ PROCESSING ({idx}/{len(dataset)}): {app_name}")
         
         try:
             # Run LangGraph pipeline
@@ -59,8 +60,10 @@ def main():
             store.save_verified(app_slug, result)
             verified_records.append(result)
             
+            logger.info(f"✅ DONE: {app_name} successfully verified.")
+            
         except Exception as e:
-            logger.error(f"Failed to process {app_name}: {e}")
+            logger.error(f"❌ FAILED to process {app_name}: {e}")
 
     # 2. Run Pulse (Analytics & Insights)
     logger.info("Running Pulse Analytics...")
