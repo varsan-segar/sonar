@@ -1,0 +1,94 @@
+{
+  "app_name": "Telegram",
+  "website": "core.telegram.org",
+  "discovered_urls": [
+    {
+      "url": "https://core.telegram.org/api",
+      "title": "Telegram Developer Documentation"
+    }
+  ],
+  "extracted_data": {
+    "category": "Messaging",
+    "developer_access": "Self Serve",
+    "authentication": [
+      "API Key",
+      "OAuth2"
+    ],
+    "api_types": [
+      "REST",
+      "WebSocket"
+    ],
+    "api_surface": "Large",
+    "buildability_verdict": "Good",
+    "buildability_blockers": []
+  },
+  "evidence": [
+    {
+      "field": "category",
+      "url": "https://core.telegram.org/api",
+      "title": "Telegram Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:07.467053Z"
+    },
+    {
+      "field": "developer_access",
+      "url": "https://core.telegram.org/api",
+      "title": "Telegram Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:07.467053Z"
+    },
+    {
+      "field": "authentication",
+      "url": "https://core.telegram.org/api",
+      "title": "Telegram Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:07.467053Z"
+    },
+    {
+      "field": "api_types",
+      "url": "https://core.telegram.org/api",
+      "title": "Telegram Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:07.467053Z"
+    },
+    {
+      "field": "api_surface",
+      "url": "https://core.telegram.org/api",
+      "title": "Telegram Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:07.467053Z"
+    },
+    {
+      "field": "buildability_verdict",
+      "url": "https://core.telegram.org/api",
+      "title": "Telegram Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:07.467053Z"
+    },
+    {
+      "field": "buildability_blockers",
+      "url": "https://core.telegram.org/api",
+      "title": "Telegram Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:07.467053Z"
+    }
+  ],
+  "verification": {
+    "status": "PASS",
+    "checks": {
+      "evidence_present": true
+    },
+    "verified_at": "2026-07-09T07:49:07.467053Z"
+  },
+  "confidence": {
+    "score": 90,
+    "band": "High",
+    "rationale": "Evidence found in official documentation."
+  },
+  "buildability": {
+    "verdict": "Good",
+    "score": 100,
+    "blockers": [],
+    "reasoning": "Pipeline verification complete."
+  }
+}

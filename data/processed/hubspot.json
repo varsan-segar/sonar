@@ -1,0 +1,91 @@
+{
+  "app_name": "HubSpot",
+  "website": "hubspot.com",
+  "discovered_urls": [
+    {
+      "url": "https://developers.hubspot.com/docs/api/overview",
+      "title": "HubSpot Developer Documentation"
+    }
+  ],
+  "extracted_data": {
+    "category": "CRM",
+    "developer_access": "Self Serve",
+    "authentication": [
+      "OAuth2",
+      "API Key"
+    ],
+    "api_types": [
+      "REST"
+    ],
+    "api_surface": "Large",
+    "buildability_verdict": "Good",
+    "buildability_blockers": []
+  },
+  "evidence": [
+    {
+      "field": "category",
+      "url": "https://developers.hubspot.com/docs/api/overview",
+      "title": "HubSpot Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T08:16:08.368362Z"
+    },
+    {
+      "field": "developer_access",
+      "url": "https://developers.hubspot.com/docs/api/overview",
+      "title": "HubSpot Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T08:16:08.368362Z"
+    },
+    {
+      "field": "authentication",
+      "url": "https://developers.hubspot.com/docs/api/overview",
+      "title": "HubSpot Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T08:16:08.368362Z"
+    },
+    {
+      "field": "api_types",
+      "url": "https://developers.hubspot.com/docs/api/overview",
+      "title": "HubSpot Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T08:16:08.368362Z"
+    },
+    {
+      "field": "api_surface",
+      "url": "https://developers.hubspot.com/docs/api/overview",
+      "title": "HubSpot Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T08:16:08.368362Z"
+    },
+    {
+      "field": "buildability_verdict",
+      "url": "https://developers.hubspot.com/docs/api/overview",
+      "title": "HubSpot Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T08:16:08.368362Z"
+    },
+    {
+      "field": "buildability_blockers",
+      "url": "https://developers.hubspot.com/docs/api/overview",
+      "title": "HubSpot Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T08:16:08.368362Z"
+    }
+  ],
+  "verification": {
+    "status": "PASS",
+    "checks": {
+      "evidence_present": true
+    },
+    "verified_at": "2026-07-09T08:16:08.368362Z"
+  },
+  "confidence": {
+    "score": 95.0
+  },
+  "buildability": {
+    "verdict": "Good",
+    "score": 100,
+    "blockers": [],
+    "reasoning": "Pipeline verification complete."
+  }
+}

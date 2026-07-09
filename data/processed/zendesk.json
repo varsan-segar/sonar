@@ -1,0 +1,96 @@
+{
+  "app_name": "Zendesk",
+  "website": "zendesk.com",
+  "discovered_urls": [
+    {
+      "url": "https://developer.zendesk.com/api-reference/",
+      "title": "Zendesk Developer Documentation"
+    }
+  ],
+  "extracted_data": {
+    "category": "Customer Support",
+    "developer_access": "Self Serve",
+    "authentication": [
+      "OAuth2",
+      "API Key",
+      "Basic"
+    ],
+    "api_types": [
+      "REST"
+    ],
+    "api_surface": "Large",
+    "buildability_verdict": "Good",
+    "buildability_blockers": [
+      "None"
+    ]
+  },
+  "evidence": [
+    {
+      "field": "category",
+      "url": "https://developer.zendesk.com/api-reference/",
+      "title": "Zendesk Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:33.606220Z"
+    },
+    {
+      "field": "developer_access",
+      "url": "https://developer.zendesk.com/api-reference/",
+      "title": "Zendesk Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:33.606220Z"
+    },
+    {
+      "field": "authentication",
+      "url": "https://developer.zendesk.com/api-reference/",
+      "title": "Zendesk Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:33.606220Z"
+    },
+    {
+      "field": "api_types",
+      "url": "https://developer.zendesk.com/api-reference/",
+      "title": "Zendesk Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:33.606220Z"
+    },
+    {
+      "field": "api_surface",
+      "url": "https://developer.zendesk.com/api-reference/",
+      "title": "Zendesk Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:33.606220Z"
+    },
+    {
+      "field": "buildability_verdict",
+      "url": "https://developer.zendesk.com/api-reference/",
+      "title": "Zendesk Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:33.606220Z"
+    },
+    {
+      "field": "buildability_blockers",
+      "url": "https://developer.zendesk.com/api-reference/",
+      "title": "Zendesk Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:33.606220Z"
+    }
+  ],
+  "verification": {
+    "status": "PASS",
+    "checks": {
+      "evidence_present": true
+    },
+    "verified_at": "2026-07-09T07:48:33.606220Z"
+  },
+  "confidence": {
+    "score": 90,
+    "band": "High",
+    "rationale": "Evidence found in official documentation."
+  },
+  "buildability": {
+    "verdict": "Good",
+    "score": 100,
+    "blockers": [],
+    "reasoning": "Pipeline verification complete."
+  }
+}

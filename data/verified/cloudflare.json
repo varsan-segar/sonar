@@ -1,0 +1,93 @@
+{
+  "app_name": "Cloudflare",
+  "website": "developers.cloudflare.com/api",
+  "discovered_urls": [
+    {
+      "url": "https://developers.cloudflare.com/api",
+      "title": "Cloudflare Developer Documentation"
+    }
+  ],
+  "extracted_data": {
+    "category": "Web Security and Performance",
+    "developer_access": "Self Serve",
+    "authentication": [
+      "API Key",
+      "OAuth2"
+    ],
+    "api_types": [
+      "REST"
+    ],
+    "api_surface": "Large",
+    "buildability_verdict": "Good",
+    "buildability_blockers": []
+  },
+  "evidence": [
+    {
+      "field": "category",
+      "url": "https://developers.cloudflare.com/api",
+      "title": "Cloudflare Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:23.449546Z"
+    },
+    {
+      "field": "developer_access",
+      "url": "https://developers.cloudflare.com/api",
+      "title": "Cloudflare Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:23.449546Z"
+    },
+    {
+      "field": "authentication",
+      "url": "https://developers.cloudflare.com/api",
+      "title": "Cloudflare Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:23.449546Z"
+    },
+    {
+      "field": "api_types",
+      "url": "https://developers.cloudflare.com/api",
+      "title": "Cloudflare Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:23.449546Z"
+    },
+    {
+      "field": "api_surface",
+      "url": "https://developers.cloudflare.com/api",
+      "title": "Cloudflare Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:23.449546Z"
+    },
+    {
+      "field": "buildability_verdict",
+      "url": "https://developers.cloudflare.com/api",
+      "title": "Cloudflare Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:23.449546Z"
+    },
+    {
+      "field": "buildability_blockers",
+      "url": "https://developers.cloudflare.com/api",
+      "title": "Cloudflare Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:23.449546Z"
+    }
+  ],
+  "verification": {
+    "status": "PASS",
+    "checks": {
+      "evidence_present": true
+    },
+    "verified_at": "2026-07-09T07:50:23.449911Z"
+  },
+  "confidence": {
+    "score": 90,
+    "band": "High",
+    "rationale": "Evidence found in official documentation."
+  },
+  "buildability": {
+    "verdict": "Good",
+    "score": 100,
+    "blockers": [],
+    "reasoning": "Pipeline verification complete."
+  }
+}

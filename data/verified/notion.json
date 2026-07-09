@@ -1,0 +1,93 @@
+{
+  "app_name": "Notion",
+  "website": "developers.notion.com",
+  "discovered_urls": [
+    {
+      "url": "https://developers.notion.com/docs",
+      "title": "Notion Developer Documentation"
+    }
+  ],
+  "extracted_data": {
+    "category": "Productivity",
+    "developer_access": "Self Serve",
+    "authentication": [
+      "OAuth2",
+      "API Key"
+    ],
+    "api_types": [
+      "REST"
+    ],
+    "api_surface": "Medium",
+    "buildability_verdict": "Good",
+    "buildability_blockers": []
+  },
+  "evidence": [
+    {
+      "field": "category",
+      "url": "https://developers.notion.com/docs",
+      "title": "Notion Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:38.398399Z"
+    },
+    {
+      "field": "developer_access",
+      "url": "https://developers.notion.com/docs",
+      "title": "Notion Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:38.398399Z"
+    },
+    {
+      "field": "authentication",
+      "url": "https://developers.notion.com/docs",
+      "title": "Notion Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:38.398399Z"
+    },
+    {
+      "field": "api_types",
+      "url": "https://developers.notion.com/docs",
+      "title": "Notion Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:38.398399Z"
+    },
+    {
+      "field": "api_surface",
+      "url": "https://developers.notion.com/docs",
+      "title": "Notion Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:38.398399Z"
+    },
+    {
+      "field": "buildability_verdict",
+      "url": "https://developers.notion.com/docs",
+      "title": "Notion Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:38.398399Z"
+    },
+    {
+      "field": "buildability_blockers",
+      "url": "https://developers.notion.com/docs",
+      "title": "Notion Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:38.398399Z"
+    }
+  ],
+  "verification": {
+    "status": "PASS",
+    "checks": {
+      "evidence_present": true
+    },
+    "verified_at": "2026-07-09T07:50:38.398399Z"
+  },
+  "confidence": {
+    "score": 90,
+    "band": "High",
+    "rationale": "Evidence found in official documentation."
+  },
+  "buildability": {
+    "verdict": "Good",
+    "score": 100,
+    "blockers": [],
+    "reasoning": "Pipeline verification complete."
+  }
+}

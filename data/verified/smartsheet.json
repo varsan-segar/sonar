@@ -1,0 +1,95 @@
+{
+  "app_name": "Smartsheet",
+  "website": "smartsheet.com/developers",
+  "discovered_urls": [
+    {
+      "url": "https://smartsheet.redoc.ly/",
+      "title": "Smartsheet Developer Documentation"
+    }
+  ],
+  "extracted_data": {
+    "category": "Project Management",
+    "developer_access": "Self Serve",
+    "authentication": [
+      "OAuth2",
+      "API Key"
+    ],
+    "api_types": [
+      "REST"
+    ],
+    "api_surface": "Medium",
+    "buildability_verdict": "Good",
+    "buildability_blockers": [
+      "None identified"
+    ]
+  },
+  "evidence": [
+    {
+      "field": "category",
+      "url": "https://smartsheet.redoc.ly/",
+      "title": "Smartsheet Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:55.928506Z"
+    },
+    {
+      "field": "developer_access",
+      "url": "https://smartsheet.redoc.ly/",
+      "title": "Smartsheet Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:55.928506Z"
+    },
+    {
+      "field": "authentication",
+      "url": "https://smartsheet.redoc.ly/",
+      "title": "Smartsheet Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:55.928506Z"
+    },
+    {
+      "field": "api_types",
+      "url": "https://smartsheet.redoc.ly/",
+      "title": "Smartsheet Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:55.928506Z"
+    },
+    {
+      "field": "api_surface",
+      "url": "https://smartsheet.redoc.ly/",
+      "title": "Smartsheet Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:55.928506Z"
+    },
+    {
+      "field": "buildability_verdict",
+      "url": "https://smartsheet.redoc.ly/",
+      "title": "Smartsheet Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:55.928506Z"
+    },
+    {
+      "field": "buildability_blockers",
+      "url": "https://smartsheet.redoc.ly/",
+      "title": "Smartsheet Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:55.928506Z"
+    }
+  ],
+  "verification": {
+    "status": "PASS",
+    "checks": {
+      "evidence_present": true
+    },
+    "verified_at": "2026-07-09T07:50:55.928506Z"
+  },
+  "confidence": {
+    "score": 90,
+    "band": "High",
+    "rationale": "Evidence found in official documentation."
+  },
+  "buildability": {
+    "verdict": "Good",
+    "score": 100,
+    "blockers": [],
+    "reasoning": "Pipeline verification complete."
+  }
+}

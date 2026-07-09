@@ -1,0 +1,93 @@
+{
+  "app_name": "SendGrid",
+  "website": "sendgrid.com",
+  "discovered_urls": [
+    {
+      "url": "https://sendgrid.com/docs/API_Reference/api_reference.html",
+      "title": "SendGrid Developer Documentation"
+    }
+  ],
+  "extracted_data": {
+    "category": "Email Delivery",
+    "developer_access": "Self Serve",
+    "authentication": [
+      "API Key",
+      "OAuth2"
+    ],
+    "api_types": [
+      "REST"
+    ],
+    "api_surface": "Medium",
+    "buildability_verdict": "Good",
+    "buildability_blockers": []
+  },
+  "evidence": [
+    {
+      "field": "category",
+      "url": "https://sendgrid.com/docs/API_Reference/api_reference.html",
+      "title": "SendGrid Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:34.601257Z"
+    },
+    {
+      "field": "developer_access",
+      "url": "https://sendgrid.com/docs/API_Reference/api_reference.html",
+      "title": "SendGrid Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:34.601257Z"
+    },
+    {
+      "field": "authentication",
+      "url": "https://sendgrid.com/docs/API_Reference/api_reference.html",
+      "title": "SendGrid Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:34.601257Z"
+    },
+    {
+      "field": "api_types",
+      "url": "https://sendgrid.com/docs/API_Reference/api_reference.html",
+      "title": "SendGrid Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:34.601257Z"
+    },
+    {
+      "field": "api_surface",
+      "url": "https://sendgrid.com/docs/API_Reference/api_reference.html",
+      "title": "SendGrid Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:34.601257Z"
+    },
+    {
+      "field": "buildability_verdict",
+      "url": "https://sendgrid.com/docs/API_Reference/api_reference.html",
+      "title": "SendGrid Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:34.601257Z"
+    },
+    {
+      "field": "buildability_blockers",
+      "url": "https://sendgrid.com/docs/API_Reference/api_reference.html",
+      "title": "SendGrid Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:34.601257Z"
+    }
+  ],
+  "verification": {
+    "status": "PASS",
+    "checks": {
+      "evidence_present": true
+    },
+    "verified_at": "2026-07-09T07:49:34.601257Z"
+  },
+  "confidence": {
+    "score": 90,
+    "band": "High",
+    "rationale": "Evidence found in official documentation."
+  },
+  "buildability": {
+    "verdict": "Good",
+    "score": 100,
+    "blockers": [],
+    "reasoning": "Pipeline verification complete."
+  }
+}

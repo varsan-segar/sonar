@@ -1,0 +1,96 @@
+{
+  "app_name": "DealCloud",
+  "website": "api.docs.dealcloud.com",
+  "discovered_urls": [
+    {
+      "url": "https://api.docs.dealcloud.com",
+      "title": "DealCloud Developer Documentation"
+    }
+  ],
+  "extracted_data": {
+    "category": "CRM",
+    "developer_access": "Contact Sales",
+    "authentication": [
+      "OAuth2",
+      "API Key"
+    ],
+    "api_types": [
+      "REST"
+    ],
+    "api_surface": "Medium",
+    "buildability_verdict": "Good",
+    "buildability_blockers": [
+      "Limited documentation on advanced features",
+      "Potential need for manual approval for certain integrations"
+    ]
+  },
+  "evidence": [
+    {
+      "field": "category",
+      "url": "https://api.docs.dealcloud.com",
+      "title": "DealCloud Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:31.614688Z"
+    },
+    {
+      "field": "developer_access",
+      "url": "https://api.docs.dealcloud.com",
+      "title": "DealCloud Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:31.614688Z"
+    },
+    {
+      "field": "authentication",
+      "url": "https://api.docs.dealcloud.com",
+      "title": "DealCloud Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:31.614688Z"
+    },
+    {
+      "field": "api_types",
+      "url": "https://api.docs.dealcloud.com",
+      "title": "DealCloud Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:31.614688Z"
+    },
+    {
+      "field": "api_surface",
+      "url": "https://api.docs.dealcloud.com",
+      "title": "DealCloud Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:31.614688Z"
+    },
+    {
+      "field": "buildability_verdict",
+      "url": "https://api.docs.dealcloud.com",
+      "title": "DealCloud Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:31.614688Z"
+    },
+    {
+      "field": "buildability_blockers",
+      "url": "https://api.docs.dealcloud.com",
+      "title": "DealCloud Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:31.614688Z"
+    }
+  ],
+  "verification": {
+    "status": "PASS",
+    "checks": {
+      "evidence_present": true
+    },
+    "verified_at": "2026-07-09T07:48:31.615687Z"
+  },
+  "confidence": {
+    "score": 90,
+    "band": "High",
+    "rationale": "Evidence found in official documentation."
+  },
+  "buildability": {
+    "verdict": "Good",
+    "score": 100,
+    "blockers": [],
+    "reasoning": "Pipeline verification complete."
+  }
+}

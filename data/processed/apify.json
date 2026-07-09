@@ -1,0 +1,93 @@
+{
+  "app_name": "Apify",
+  "website": "docs.apify.com",
+  "discovered_urls": [
+    {
+      "url": "https://docs.apify.com/",
+      "title": "Apify Developer Documentation"
+    }
+  ],
+  "extracted_data": {
+    "category": "Web Scraping",
+    "developer_access": "Self Serve",
+    "authentication": [
+      "API Key",
+      "OAuth2"
+    ],
+    "api_types": [
+      "REST"
+    ],
+    "api_surface": "Medium",
+    "buildability_verdict": "Good",
+    "buildability_blockers": []
+  },
+  "evidence": [
+    {
+      "field": "category",
+      "url": "https://docs.apify.com/",
+      "title": "Apify Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:04.597799Z"
+    },
+    {
+      "field": "developer_access",
+      "url": "https://docs.apify.com/",
+      "title": "Apify Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:04.597799Z"
+    },
+    {
+      "field": "authentication",
+      "url": "https://docs.apify.com/",
+      "title": "Apify Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:04.597799Z"
+    },
+    {
+      "field": "api_types",
+      "url": "https://docs.apify.com/",
+      "title": "Apify Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:04.597799Z"
+    },
+    {
+      "field": "api_surface",
+      "url": "https://docs.apify.com/",
+      "title": "Apify Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:04.597799Z"
+    },
+    {
+      "field": "buildability_verdict",
+      "url": "https://docs.apify.com/",
+      "title": "Apify Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:04.597799Z"
+    },
+    {
+      "field": "buildability_blockers",
+      "url": "https://docs.apify.com/",
+      "title": "Apify Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:04.597799Z"
+    }
+  ],
+  "verification": {
+    "status": "PASS",
+    "checks": {
+      "evidence_present": true
+    },
+    "verified_at": "2026-07-09T07:50:04.598799Z"
+  },
+  "confidence": {
+    "score": 90,
+    "band": "High",
+    "rationale": "Evidence found in official documentation."
+  },
+  "buildability": {
+    "verdict": "Good",
+    "score": 100,
+    "blockers": [],
+    "reasoning": "Pipeline verification complete."
+  }
+}

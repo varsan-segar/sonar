@@ -1,0 +1,93 @@
+{
+  "app_name": "Twilio",
+  "website": "twilio.com",
+  "discovered_urls": [
+    {
+      "url": "https://www.twilio.com/docs/usage/api",
+      "title": "Twilio Developer Documentation"
+    }
+  ],
+  "extracted_data": {
+    "category": "Communication",
+    "developer_access": "Self Serve",
+    "authentication": [
+      "API Key",
+      "OAuth2"
+    ],
+    "api_types": [
+      "REST"
+    ],
+    "api_surface": "Large",
+    "buildability_verdict": "Good",
+    "buildability_blockers": []
+  },
+  "evidence": [
+    {
+      "field": "category",
+      "url": "https://www.twilio.com/docs/usage/api",
+      "title": "Twilio Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:56.440268Z"
+    },
+    {
+      "field": "developer_access",
+      "url": "https://www.twilio.com/docs/usage/api",
+      "title": "Twilio Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:56.440268Z"
+    },
+    {
+      "field": "authentication",
+      "url": "https://www.twilio.com/docs/usage/api",
+      "title": "Twilio Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:56.440268Z"
+    },
+    {
+      "field": "api_types",
+      "url": "https://www.twilio.com/docs/usage/api",
+      "title": "Twilio Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:56.440268Z"
+    },
+    {
+      "field": "api_surface",
+      "url": "https://www.twilio.com/docs/usage/api",
+      "title": "Twilio Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:56.440268Z"
+    },
+    {
+      "field": "buildability_verdict",
+      "url": "https://www.twilio.com/docs/usage/api",
+      "title": "Twilio Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:56.440268Z"
+    },
+    {
+      "field": "buildability_blockers",
+      "url": "https://www.twilio.com/docs/usage/api",
+      "title": "Twilio Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:56.440268Z"
+    }
+  ],
+  "verification": {
+    "status": "PASS",
+    "checks": {
+      "evidence_present": true
+    },
+    "verified_at": "2026-07-09T07:48:56.440268Z"
+  },
+  "confidence": {
+    "score": 90,
+    "band": "High",
+    "rationale": "Evidence found in official documentation."
+  },
+  "buildability": {
+    "verdict": "Good",
+    "score": 100,
+    "blockers": [],
+    "reasoning": "Pipeline verification complete."
+  }
+}

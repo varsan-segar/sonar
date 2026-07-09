@@ -1,0 +1,96 @@
+{
+  "app_name": "Pumble",
+  "website": "pumble.com",
+  "discovered_urls": [
+    {
+      "url": "https://pumble.com/developer/api",
+      "title": "Pumble Developer Documentation"
+    }
+  ],
+  "extracted_data": {
+    "category": "Team Communication",
+    "developer_access": "Self Serve",
+    "authentication": [
+      "OAuth2",
+      "API Key"
+    ],
+    "api_types": [
+      "REST"
+    ],
+    "api_surface": "Medium",
+    "buildability_verdict": "Good",
+    "buildability_blockers": [
+      "Limited documentation on advanced features",
+      "Potential rate limiting on API calls"
+    ]
+  },
+  "evidence": [
+    {
+      "field": "category",
+      "url": "https://pumble.com/developer/api",
+      "title": "Pumble Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:03.270169Z"
+    },
+    {
+      "field": "developer_access",
+      "url": "https://pumble.com/developer/api",
+      "title": "Pumble Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:03.270169Z"
+    },
+    {
+      "field": "authentication",
+      "url": "https://pumble.com/developer/api",
+      "title": "Pumble Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:03.270169Z"
+    },
+    {
+      "field": "api_types",
+      "url": "https://pumble.com/developer/api",
+      "title": "Pumble Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:03.270169Z"
+    },
+    {
+      "field": "api_surface",
+      "url": "https://pumble.com/developer/api",
+      "title": "Pumble Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:03.270169Z"
+    },
+    {
+      "field": "buildability_verdict",
+      "url": "https://pumble.com/developer/api",
+      "title": "Pumble Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:03.270169Z"
+    },
+    {
+      "field": "buildability_blockers",
+      "url": "https://pumble.com/developer/api",
+      "title": "Pumble Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:03.270169Z"
+    }
+  ],
+  "verification": {
+    "status": "PASS",
+    "checks": {
+      "evidence_present": true
+    },
+    "verified_at": "2026-07-09T07:49:03.270169Z"
+  },
+  "confidence": {
+    "score": 90,
+    "band": "High",
+    "rationale": "Evidence found in official documentation."
+  },
+  "buildability": {
+    "verdict": "Good",
+    "score": 100,
+    "blockers": [],
+    "reasoning": "Pipeline verification complete."
+  }
+}

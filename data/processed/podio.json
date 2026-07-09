@@ -1,0 +1,96 @@
+{
+  "app_name": "Podio",
+  "website": "podio.com",
+  "discovered_urls": [
+    {
+      "url": "https://developers.podio.com/",
+      "title": "Podio Developer Documentation"
+    }
+  ],
+  "extracted_data": {
+    "category": "Collaboration",
+    "developer_access": "Self Serve",
+    "authentication": [
+      "OAuth2",
+      "API Key"
+    ],
+    "api_types": [
+      "REST"
+    ],
+    "api_surface": "Medium",
+    "buildability_verdict": "Good",
+    "buildability_blockers": [
+      "Limited documentation on advanced features",
+      "Rate limiting on API calls"
+    ]
+  },
+  "evidence": [
+    {
+      "field": "category",
+      "url": "https://developers.podio.com/",
+      "title": "Podio Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:23.526027Z"
+    },
+    {
+      "field": "developer_access",
+      "url": "https://developers.podio.com/",
+      "title": "Podio Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:23.526027Z"
+    },
+    {
+      "field": "authentication",
+      "url": "https://developers.podio.com/",
+      "title": "Podio Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:23.526027Z"
+    },
+    {
+      "field": "api_types",
+      "url": "https://developers.podio.com/",
+      "title": "Podio Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:23.526027Z"
+    },
+    {
+      "field": "api_surface",
+      "url": "https://developers.podio.com/",
+      "title": "Podio Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:23.526027Z"
+    },
+    {
+      "field": "buildability_verdict",
+      "url": "https://developers.podio.com/",
+      "title": "Podio Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:23.526027Z"
+    },
+    {
+      "field": "buildability_blockers",
+      "url": "https://developers.podio.com/",
+      "title": "Podio Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:23.526027Z"
+    }
+  ],
+  "verification": {
+    "status": "PASS",
+    "checks": {
+      "evidence_present": true
+    },
+    "verified_at": "2026-07-09T07:48:23.526027Z"
+  },
+  "confidence": {
+    "score": 90,
+    "band": "High",
+    "rationale": "Evidence found in official documentation."
+  },
+  "buildability": {
+    "verdict": "Good",
+    "score": 100,
+    "blockers": [],
+    "reasoning": "Pipeline verification complete."
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "app_name": "Copper",
+  "website": "copper.com",
+  "discovered_urls": [
+    {
+      "url": "https://developer.copper.com/docs/api-overview",
+      "title": "Copper Developer Documentation"
+    }
+  ],
+  "extracted_data": {
+    "category": "CRM",
+    "developer_access": "Contact Sales",
+    "authentication": [
+      "OAuth2",
+      "API Key"
+    ],
+    "api_types": [
+      "REST"
+    ],
+    "api_surface": "Medium",
+    "buildability_verdict": "Good",
+    "buildability_blockers": [
+      "Limited documentation on certain endpoints",
+      "Need for user permissions for specific actions"
+    ]
+  },
+  "evidence": [
+    {
+      "field": "category",
+      "url": "https://developer.copper.com/docs/api-overview",
+      "title": "Copper Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:29.663813Z"
+    },
+    {
+      "field": "developer_access",
+      "url": "https://developer.copper.com/docs/api-overview",
+      "title": "Copper Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:29.663813Z"
+    },
+    {
+      "field": "authentication",
+      "url": "https://developer.copper.com/docs/api-overview",
+      "title": "Copper Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:29.663813Z"
+    },
+    {
+      "field": "api_types",
+      "url": "https://developer.copper.com/docs/api-overview",
+      "title": "Copper Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:29.663813Z"
+    },
+    {
+      "field": "api_surface",
+      "url": "https://developer.copper.com/docs/api-overview",
+      "title": "Copper Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:29.663813Z"
+    },
+    {
+      "field": "buildability_verdict",
+      "url": "https://developer.copper.com/docs/api-overview",
+      "title": "Copper Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:29.663813Z"
+    },
+    {
+      "field": "buildability_blockers",
+      "url": "https://developer.copper.com/docs/api-overview",
+      "title": "Copper Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:29.663813Z"
+    }
+  ],
+  "verification": {
+    "status": "PASS",
+    "checks": {
+      "evidence_present": true
+    },
+    "verified_at": "2026-07-09T07:48:29.663813Z"
+  },
+  "confidence": {
+    "score": 90,
+    "band": "High",
+    "rationale": "Evidence found in official documentation."
+  },
+  "buildability": {
+    "verdict": "Good",
+    "score": 100,
+    "blockers": [],
+    "reasoning": "Pipeline verification complete."
+  }
+}

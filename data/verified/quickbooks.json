@@ -1,0 +1,93 @@
+{
+  "app_name": "QuickBooks",
+  "website": "developer.intuit.com",
+  "discovered_urls": [
+    {
+      "url": "https://developer.intuit.com/app/developer/qbo/docs/api/accounting/overview",
+      "title": "QuickBooks Developer Documentation"
+    }
+  ],
+  "extracted_data": {
+    "category": "Finance",
+    "developer_access": "Self Serve",
+    "authentication": [
+      "OAuth2",
+      "API Key"
+    ],
+    "api_types": [
+      "REST"
+    ],
+    "api_surface": "Large",
+    "buildability_verdict": "Good",
+    "buildability_blockers": []
+  },
+  "evidence": [
+    {
+      "field": "category",
+      "url": "https://developer.intuit.com/app/developer/qbo/docs/api/accounting/overview",
+      "title": "QuickBooks Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:51:09.851364Z"
+    },
+    {
+      "field": "developer_access",
+      "url": "https://developer.intuit.com/app/developer/qbo/docs/api/accounting/overview",
+      "title": "QuickBooks Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:51:09.851364Z"
+    },
+    {
+      "field": "authentication",
+      "url": "https://developer.intuit.com/app/developer/qbo/docs/api/accounting/overview",
+      "title": "QuickBooks Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:51:09.851364Z"
+    },
+    {
+      "field": "api_types",
+      "url": "https://developer.intuit.com/app/developer/qbo/docs/api/accounting/overview",
+      "title": "QuickBooks Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:51:09.851364Z"
+    },
+    {
+      "field": "api_surface",
+      "url": "https://developer.intuit.com/app/developer/qbo/docs/api/accounting/overview",
+      "title": "QuickBooks Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:51:09.851364Z"
+    },
+    {
+      "field": "buildability_verdict",
+      "url": "https://developer.intuit.com/app/developer/qbo/docs/api/accounting/overview",
+      "title": "QuickBooks Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:51:09.851364Z"
+    },
+    {
+      "field": "buildability_blockers",
+      "url": "https://developer.intuit.com/app/developer/qbo/docs/api/accounting/overview",
+      "title": "QuickBooks Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:51:09.851364Z"
+    }
+  ],
+  "verification": {
+    "status": "PASS",
+    "checks": {
+      "evidence_present": true
+    },
+    "verified_at": "2026-07-09T07:51:09.851364Z"
+  },
+  "confidence": {
+    "score": 90,
+    "band": "High",
+    "rationale": "Evidence found in official documentation."
+  },
+  "buildability": {
+    "verdict": "Good",
+    "score": 100,
+    "blockers": [],
+    "reasoning": "Pipeline verification complete."
+  }
+}

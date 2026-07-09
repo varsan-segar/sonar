@@ -1,0 +1,93 @@
+{
+  "app_name": "WooCommerce",
+  "website": "woocommerce.com/document/woocommerce-rest-api",
+  "discovered_urls": [
+    {
+      "url": "https://woocommerce.com/document/woocommerce-rest-api/",
+      "title": "WooCommerce Developer Documentation"
+    }
+  ],
+  "extracted_data": {
+    "category": "E-commerce",
+    "developer_access": "Self Serve",
+    "authentication": [
+      "OAuth1",
+      "API Key"
+    ],
+    "api_types": [
+      "REST"
+    ],
+    "api_surface": "Medium",
+    "buildability_verdict": "Good",
+    "buildability_blockers": []
+  },
+  "evidence": [
+    {
+      "field": "category",
+      "url": "https://woocommerce.com/document/woocommerce-rest-api/",
+      "title": "WooCommerce Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:38.526821Z"
+    },
+    {
+      "field": "developer_access",
+      "url": "https://woocommerce.com/document/woocommerce-rest-api/",
+      "title": "WooCommerce Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:38.526821Z"
+    },
+    {
+      "field": "authentication",
+      "url": "https://woocommerce.com/document/woocommerce-rest-api/",
+      "title": "WooCommerce Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:38.526821Z"
+    },
+    {
+      "field": "api_types",
+      "url": "https://woocommerce.com/document/woocommerce-rest-api/",
+      "title": "WooCommerce Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:38.526821Z"
+    },
+    {
+      "field": "api_surface",
+      "url": "https://woocommerce.com/document/woocommerce-rest-api/",
+      "title": "WooCommerce Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:38.526821Z"
+    },
+    {
+      "field": "buildability_verdict",
+      "url": "https://woocommerce.com/document/woocommerce-rest-api/",
+      "title": "WooCommerce Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:38.526821Z"
+    },
+    {
+      "field": "buildability_blockers",
+      "url": "https://woocommerce.com/document/woocommerce-rest-api/",
+      "title": "WooCommerce Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:38.526821Z"
+    }
+  ],
+  "verification": {
+    "status": "PASS",
+    "checks": {
+      "evidence_present": true
+    },
+    "verified_at": "2026-07-09T07:49:38.526821Z"
+  },
+  "confidence": {
+    "score": 90,
+    "band": "High",
+    "rationale": "Evidence found in official documentation."
+  },
+  "buildability": {
+    "verdict": "Good",
+    "score": 100,
+    "blockers": [],
+    "reasoning": "Pipeline verification complete."
+  }
+}

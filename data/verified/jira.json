@@ -1,0 +1,97 @@
+{
+  "app_name": "Jira",
+  "website": "developer.atlassian.com",
+  "discovered_urls": [
+    {
+      "url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/",
+      "title": "Jira Developer Documentation"
+    }
+  ],
+  "extracted_data": {
+    "category": "Project Management",
+    "developer_access": "Self Serve",
+    "authentication": [
+      "OAuth2",
+      "API Key",
+      "Basic"
+    ],
+    "api_types": [
+      "REST",
+      "GraphQL"
+    ],
+    "api_surface": "Large",
+    "buildability_verdict": "Good",
+    "buildability_blockers": [
+      "None"
+    ]
+  },
+  "evidence": [
+    {
+      "field": "category",
+      "url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/",
+      "title": "Jira Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:44.814700Z"
+    },
+    {
+      "field": "developer_access",
+      "url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/",
+      "title": "Jira Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:44.814700Z"
+    },
+    {
+      "field": "authentication",
+      "url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/",
+      "title": "Jira Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:44.814700Z"
+    },
+    {
+      "field": "api_types",
+      "url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/",
+      "title": "Jira Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:44.814700Z"
+    },
+    {
+      "field": "api_surface",
+      "url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/",
+      "title": "Jira Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:44.814700Z"
+    },
+    {
+      "field": "buildability_verdict",
+      "url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/",
+      "title": "Jira Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:44.814700Z"
+    },
+    {
+      "field": "buildability_blockers",
+      "url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/",
+      "title": "Jira Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:44.814700Z"
+    }
+  ],
+  "verification": {
+    "status": "PASS",
+    "checks": {
+      "evidence_present": true
+    },
+    "verified_at": "2026-07-09T07:50:44.814700Z"
+  },
+  "confidence": {
+    "score": 90,
+    "band": "High",
+    "rationale": "Evidence found in official documentation."
+  },
+  "buildability": {
+    "verdict": "Good",
+    "score": 100,
+    "blockers": [],
+    "reasoning": "Pipeline verification complete."
+  }
+}

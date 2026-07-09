@@ -1,0 +1,93 @@
+{
+  "app_name": "Gorgias",
+  "website": "gorgias.com",
+  "discovered_urls": [
+    {
+      "url": "https://developers.gorgias.com/",
+      "title": "Gorgias Developer Documentation"
+    }
+  ],
+  "extracted_data": {
+    "category": "Customer Support",
+    "developer_access": "Self Serve",
+    "authentication": [
+      "API Key",
+      "OAuth2"
+    ],
+    "api_types": [
+      "REST"
+    ],
+    "api_surface": "Medium",
+    "buildability_verdict": "Good",
+    "buildability_blockers": []
+  },
+  "evidence": [
+    {
+      "field": "category",
+      "url": "https://developers.gorgias.com/",
+      "title": "Gorgias Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:50.581360Z"
+    },
+    {
+      "field": "developer_access",
+      "url": "https://developers.gorgias.com/",
+      "title": "Gorgias Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:50.581360Z"
+    },
+    {
+      "field": "authentication",
+      "url": "https://developers.gorgias.com/",
+      "title": "Gorgias Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:50.581360Z"
+    },
+    {
+      "field": "api_types",
+      "url": "https://developers.gorgias.com/",
+      "title": "Gorgias Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:50.581360Z"
+    },
+    {
+      "field": "api_surface",
+      "url": "https://developers.gorgias.com/",
+      "title": "Gorgias Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:50.581360Z"
+    },
+    {
+      "field": "buildability_verdict",
+      "url": "https://developers.gorgias.com/",
+      "title": "Gorgias Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:50.581360Z"
+    },
+    {
+      "field": "buildability_blockers",
+      "url": "https://developers.gorgias.com/",
+      "title": "Gorgias Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:50.581360Z"
+    }
+  ],
+  "verification": {
+    "status": "PASS",
+    "checks": {
+      "evidence_present": true
+    },
+    "verified_at": "2026-07-09T07:48:50.581360Z"
+  },
+  "confidence": {
+    "score": 90,
+    "band": "High",
+    "rationale": "Evidence found in official documentation."
+  },
+  "buildability": {
+    "verdict": "Good",
+    "score": 100,
+    "blockers": [],
+    "reasoning": "Pipeline verification complete."
+  }
+}

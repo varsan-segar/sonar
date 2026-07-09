@@ -1,0 +1,96 @@
+{
+  "app_name": "NotebookLM",
+  "website": "cloud.google.com/gemini",
+  "discovered_urls": [
+    {
+      "url": "https://cloud.google.com/gemini/docs/api-overview",
+      "title": "NotebookLM Developer Documentation"
+    }
+  ],
+  "extracted_data": {
+    "category": "AI/ML",
+    "developer_access": "Contact Sales",
+    "authentication": [
+      "OAuth2",
+      "API Key"
+    ],
+    "api_types": [
+      "REST"
+    ],
+    "api_surface": "Medium",
+    "buildability_verdict": "Good",
+    "buildability_blockers": [
+      "Limited documentation",
+      "Potential rate limits"
+    ]
+  },
+  "evidence": [
+    {
+      "field": "category",
+      "url": "https://cloud.google.com/gemini/docs/api-overview",
+      "title": "NotebookLM Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:51:19.036392Z"
+    },
+    {
+      "field": "developer_access",
+      "url": "https://cloud.google.com/gemini/docs/api-overview",
+      "title": "NotebookLM Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:51:19.036392Z"
+    },
+    {
+      "field": "authentication",
+      "url": "https://cloud.google.com/gemini/docs/api-overview",
+      "title": "NotebookLM Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:51:19.036392Z"
+    },
+    {
+      "field": "api_types",
+      "url": "https://cloud.google.com/gemini/docs/api-overview",
+      "title": "NotebookLM Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:51:19.036392Z"
+    },
+    {
+      "field": "api_surface",
+      "url": "https://cloud.google.com/gemini/docs/api-overview",
+      "title": "NotebookLM Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:51:19.036392Z"
+    },
+    {
+      "field": "buildability_verdict",
+      "url": "https://cloud.google.com/gemini/docs/api-overview",
+      "title": "NotebookLM Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:51:19.036392Z"
+    },
+    {
+      "field": "buildability_blockers",
+      "url": "https://cloud.google.com/gemini/docs/api-overview",
+      "title": "NotebookLM Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:51:19.036392Z"
+    }
+  ],
+  "verification": {
+    "status": "PASS",
+    "checks": {
+      "evidence_present": true
+    },
+    "verified_at": "2026-07-09T07:51:19.036392Z"
+  },
+  "confidence": {
+    "score": 90,
+    "band": "High",
+    "rationale": "Evidence found in official documentation."
+  },
+  "buildability": {
+    "verdict": "Good",
+    "score": 100,
+    "blockers": [],
+    "reasoning": "Pipeline verification complete."
+  }
+}

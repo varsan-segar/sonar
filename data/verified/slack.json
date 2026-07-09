@@ -1,0 +1,95 @@
+{
+  "app_name": "Slack",
+  "website": "slack.com",
+  "discovered_urls": [
+    {
+      "url": "https://api.slack.com/docs",
+      "title": "Slack Developer Documentation"
+    }
+  ],
+  "extracted_data": {
+    "category": "Collaboration",
+    "developer_access": "Self Serve",
+    "authentication": [
+      "OAuth2",
+      "API Key"
+    ],
+    "api_types": [
+      "REST"
+    ],
+    "api_surface": "Medium",
+    "buildability_verdict": "Good",
+    "buildability_blockers": [
+      "None"
+    ]
+  },
+  "evidence": [
+    {
+      "field": "category",
+      "url": "https://api.slack.com/docs",
+      "title": "Slack Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:54.391297Z"
+    },
+    {
+      "field": "developer_access",
+      "url": "https://api.slack.com/docs",
+      "title": "Slack Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:54.391297Z"
+    },
+    {
+      "field": "authentication",
+      "url": "https://api.slack.com/docs",
+      "title": "Slack Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:54.391297Z"
+    },
+    {
+      "field": "api_types",
+      "url": "https://api.slack.com/docs",
+      "title": "Slack Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:54.391297Z"
+    },
+    {
+      "field": "api_surface",
+      "url": "https://api.slack.com/docs",
+      "title": "Slack Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:54.391297Z"
+    },
+    {
+      "field": "buildability_verdict",
+      "url": "https://api.slack.com/docs",
+      "title": "Slack Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:54.391297Z"
+    },
+    {
+      "field": "buildability_blockers",
+      "url": "https://api.slack.com/docs",
+      "title": "Slack Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:48:54.391297Z"
+    }
+  ],
+  "verification": {
+    "status": "PASS",
+    "checks": {
+      "evidence_present": true
+    },
+    "verified_at": "2026-07-09T07:48:54.391297Z"
+  },
+  "confidence": {
+    "score": 90,
+    "band": "High",
+    "rationale": "Evidence found in official documentation."
+  },
+  "buildability": {
+    "verdict": "Good",
+    "score": 100,
+    "blockers": [],
+    "reasoning": "Pipeline verification complete."
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "app_name": "Shopify",
+  "website": "shopify.dev",
+  "discovered_urls": [
+    {
+      "url": "https://shopify.dev/api",
+      "title": "Shopify Developer Documentation"
+    }
+  ],
+  "extracted_data": {
+    "category": "E-commerce",
+    "developer_access": "Self Serve",
+    "authentication": [
+      "OAuth2",
+      "API Key"
+    ],
+    "api_types": [
+      "REST",
+      "GraphQL"
+    ],
+    "api_surface": "Large",
+    "buildability_verdict": "Good",
+    "buildability_blockers": []
+  },
+  "evidence": [
+    {
+      "field": "category",
+      "url": "https://shopify.dev/api",
+      "title": "Shopify Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:36.557073Z"
+    },
+    {
+      "field": "developer_access",
+      "url": "https://shopify.dev/api",
+      "title": "Shopify Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:36.557073Z"
+    },
+    {
+      "field": "authentication",
+      "url": "https://shopify.dev/api",
+      "title": "Shopify Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:36.557073Z"
+    },
+    {
+      "field": "api_types",
+      "url": "https://shopify.dev/api",
+      "title": "Shopify Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:36.557073Z"
+    },
+    {
+      "field": "api_surface",
+      "url": "https://shopify.dev/api",
+      "title": "Shopify Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:36.557073Z"
+    },
+    {
+      "field": "buildability_verdict",
+      "url": "https://shopify.dev/api",
+      "title": "Shopify Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:36.557073Z"
+    },
+    {
+      "field": "buildability_blockers",
+      "url": "https://shopify.dev/api",
+      "title": "Shopify Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:36.557073Z"
+    }
+  ],
+  "verification": {
+    "status": "PASS",
+    "checks": {
+      "evidence_present": true
+    },
+    "verified_at": "2026-07-09T07:49:36.558074Z"
+  },
+  "confidence": {
+    "score": 90,
+    "band": "High",
+    "rationale": "Evidence found in official documentation."
+  },
+  "buildability": {
+    "verdict": "Good",
+    "score": 100,
+    "blockers": [],
+    "reasoning": "Pipeline verification complete."
+  }
+}

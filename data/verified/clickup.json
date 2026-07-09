@@ -1,0 +1,93 @@
+{
+  "app_name": "ClickUp",
+  "website": "clickup.com/api",
+  "discovered_urls": [
+    {
+      "url": "https://clickup.com/api",
+      "title": "ClickUp Developer Documentation"
+    }
+  ],
+  "extracted_data": {
+    "category": "Project Management",
+    "developer_access": "Self Serve",
+    "authentication": [
+      "OAuth2",
+      "API Key"
+    ],
+    "api_types": [
+      "REST"
+    ],
+    "api_surface": "Medium",
+    "buildability_verdict": "Good",
+    "buildability_blockers": []
+  },
+  "evidence": [
+    {
+      "field": "category",
+      "url": "https://clickup.com/api",
+      "title": "ClickUp Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:50.729568Z"
+    },
+    {
+      "field": "developer_access",
+      "url": "https://clickup.com/api",
+      "title": "ClickUp Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:50.729568Z"
+    },
+    {
+      "field": "authentication",
+      "url": "https://clickup.com/api",
+      "title": "ClickUp Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:50.729568Z"
+    },
+    {
+      "field": "api_types",
+      "url": "https://clickup.com/api",
+      "title": "ClickUp Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:50.729568Z"
+    },
+    {
+      "field": "api_surface",
+      "url": "https://clickup.com/api",
+      "title": "ClickUp Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:50.729568Z"
+    },
+    {
+      "field": "buildability_verdict",
+      "url": "https://clickup.com/api",
+      "title": "ClickUp Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:50.729568Z"
+    },
+    {
+      "field": "buildability_blockers",
+      "url": "https://clickup.com/api",
+      "title": "ClickUp Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:50:50.729568Z"
+    }
+  ],
+  "verification": {
+    "status": "PASS",
+    "checks": {
+      "evidence_present": true
+    },
+    "verified_at": "2026-07-09T07:50:50.729568Z"
+  },
+  "confidence": {
+    "score": 90,
+    "band": "High",
+    "rationale": "Evidence found in official documentation."
+  },
+  "buildability": {
+    "verdict": "Good",
+    "score": 100,
+    "blockers": [],
+    "reasoning": "Pipeline verification complete."
+  }
+}

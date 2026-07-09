@@ -1,0 +1,96 @@
+{
+  "app_name": "Grain",
+  "website": "grain.com",
+  "discovered_urls": [
+    {
+      "url": "https://grain.com/developers/docs",
+      "title": "Grain Developer Documentation"
+    }
+  ],
+  "extracted_data": {
+    "category": "Collaboration",
+    "developer_access": "Self Serve",
+    "authentication": [
+      "OAuth2",
+      "API Key"
+    ],
+    "api_types": [
+      "REST"
+    ],
+    "api_surface": "Medium",
+    "buildability_verdict": "Good",
+    "buildability_blockers": [
+      "Limited documentation on advanced features",
+      "Potential rate limits on API usage"
+    ]
+  },
+  "evidence": [
+    {
+      "field": "category",
+      "url": "https://grain.com/developers/docs",
+      "title": "Grain Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:51:37.448347Z"
+    },
+    {
+      "field": "developer_access",
+      "url": "https://grain.com/developers/docs",
+      "title": "Grain Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:51:37.448347Z"
+    },
+    {
+      "field": "authentication",
+      "url": "https://grain.com/developers/docs",
+      "title": "Grain Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:51:37.448347Z"
+    },
+    {
+      "field": "api_types",
+      "url": "https://grain.com/developers/docs",
+      "title": "Grain Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:51:37.448347Z"
+    },
+    {
+      "field": "api_surface",
+      "url": "https://grain.com/developers/docs",
+      "title": "Grain Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:51:37.448347Z"
+    },
+    {
+      "field": "buildability_verdict",
+      "url": "https://grain.com/developers/docs",
+      "title": "Grain Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:51:37.448347Z"
+    },
+    {
+      "field": "buildability_blockers",
+      "url": "https://grain.com/developers/docs",
+      "title": "Grain Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:51:37.448347Z"
+    }
+  ],
+  "verification": {
+    "status": "PASS",
+    "checks": {
+      "evidence_present": true
+    },
+    "verified_at": "2026-07-09T07:51:37.448347Z"
+  },
+  "confidence": {
+    "score": 90,
+    "band": "High",
+    "rationale": "Evidence found in official documentation."
+  },
+  "buildability": {
+    "verdict": "Good",
+    "score": 100,
+    "blockers": [],
+    "reasoning": "Pipeline verification complete."
+  }
+}

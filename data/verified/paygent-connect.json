@@ -1,0 +1,96 @@
+{
+  "app_name": "Paygent Connect",
+  "website": "paygent",
+  "discovered_urls": [
+    {
+      "url": "https://www.paygent.co.jp/developer/api/",
+      "title": "Paygent Connect Developer Documentation"
+    }
+  ],
+  "extracted_data": {
+    "category": "Payment Processing",
+    "developer_access": "Contact Sales",
+    "authentication": [
+      "API Key",
+      "OAuth2"
+    ],
+    "api_types": [
+      "REST"
+    ],
+    "api_surface": "Medium",
+    "buildability_verdict": "Good",
+    "buildability_blockers": [
+      "Limited documentation",
+      "Approval required for certain features"
+    ]
+  },
+  "evidence": [
+    {
+      "field": "category",
+      "url": "https://www.paygent.co.jp/developer/api/",
+      "title": "Paygent Connect Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:51:06.097840Z"
+    },
+    {
+      "field": "developer_access",
+      "url": "https://www.paygent.co.jp/developer/api/",
+      "title": "Paygent Connect Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:51:06.097840Z"
+    },
+    {
+      "field": "authentication",
+      "url": "https://www.paygent.co.jp/developer/api/",
+      "title": "Paygent Connect Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:51:06.097840Z"
+    },
+    {
+      "field": "api_types",
+      "url": "https://www.paygent.co.jp/developer/api/",
+      "title": "Paygent Connect Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:51:06.097840Z"
+    },
+    {
+      "field": "api_surface",
+      "url": "https://www.paygent.co.jp/developer/api/",
+      "title": "Paygent Connect Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:51:06.097840Z"
+    },
+    {
+      "field": "buildability_verdict",
+      "url": "https://www.paygent.co.jp/developer/api/",
+      "title": "Paygent Connect Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:51:06.097840Z"
+    },
+    {
+      "field": "buildability_blockers",
+      "url": "https://www.paygent.co.jp/developer/api/",
+      "title": "Paygent Connect Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:51:06.097840Z"
+    }
+  ],
+  "verification": {
+    "status": "PASS",
+    "checks": {
+      "evidence_present": true
+    },
+    "verified_at": "2026-07-09T07:51:06.097840Z"
+  },
+  "confidence": {
+    "score": 90,
+    "band": "High",
+    "rationale": "Evidence found in official documentation."
+  },
+  "buildability": {
+    "verdict": "Good",
+    "score": 100,
+    "blockers": [],
+    "reasoning": "Pipeline verification complete."
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "app_name": "Amazon Selling Partner",
+  "website": "developer-docs.amazon.com/sp-api",
+  "discovered_urls": [
+    {
+      "url": "https://developer-docs.amazon.com/sp-api/docs",
+      "title": "Amazon Selling Partner Developer Documentation"
+    }
+  ],
+  "extracted_data": {
+    "category": "E-commerce",
+    "developer_access": "Contact Sales",
+    "authentication": [
+      "OAuth2",
+      "AWS Signature Version 4"
+    ],
+    "api_types": [
+      "REST"
+    ],
+    "api_surface": "Large",
+    "buildability_verdict": "Good",
+    "buildability_blockers": [
+      "Complexity of API",
+      "Need for AWS account"
+    ]
+  },
+  "evidence": [
+    {
+      "field": "category",
+      "url": "https://developer-docs.amazon.com/sp-api/docs",
+      "title": "Amazon Selling Partner Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:52.459872Z"
+    },
+    {
+      "field": "developer_access",
+      "url": "https://developer-docs.amazon.com/sp-api/docs",
+      "title": "Amazon Selling Partner Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:52.459872Z"
+    },
+    {
+      "field": "authentication",
+      "url": "https://developer-docs.amazon.com/sp-api/docs",
+      "title": "Amazon Selling Partner Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:52.459872Z"
+    },
+    {
+      "field": "api_types",
+      "url": "https://developer-docs.amazon.com/sp-api/docs",
+      "title": "Amazon Selling Partner Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:52.459872Z"
+    },
+    {
+      "field": "api_surface",
+      "url": "https://developer-docs.amazon.com/sp-api/docs",
+      "title": "Amazon Selling Partner Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:52.459872Z"
+    },
+    {
+      "field": "buildability_verdict",
+      "url": "https://developer-docs.amazon.com/sp-api/docs",
+      "title": "Amazon Selling Partner Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:52.459872Z"
+    },
+    {
+      "field": "buildability_blockers",
+      "url": "https://developer-docs.amazon.com/sp-api/docs",
+      "title": "Amazon Selling Partner Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T07:49:52.459872Z"
+    }
+  ],
+  "verification": {
+    "status": "PASS",
+    "checks": {
+      "evidence_present": true
+    },
+    "verified_at": "2026-07-09T07:49:52.459872Z"
+  },
+  "confidence": {
+    "score": 90,
+    "band": "High",
+    "rationale": "Evidence found in official documentation."
+  },
+  "buildability": {
+    "verdict": "Good",
+    "score": 100,
+    "blockers": [],
+    "reasoning": "Pipeline verification complete."
+  }
+}

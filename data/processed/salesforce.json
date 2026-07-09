@@ -1,0 +1,94 @@
+{
+  "app_name": "Salesforce",
+  "website": "salesforce.com",
+  "discovered_urls": [
+    {
+      "url": "https://developer.salesforce.com/docs/atlas.en.api.meta/api/intro_what_is_api.htm",
+      "title": "Salesforce Developer Documentation"
+    }
+  ],
+  "extracted_data": {
+    "category": "CRM",
+    "developer_access": "Self Serve",
+    "authentication": [
+      "OAuth2",
+      "API Key",
+      "Basic"
+    ],
+    "api_types": [
+      "REST",
+      "SOAP",
+      "GraphQL"
+    ],
+    "api_surface": "Large",
+    "buildability_verdict": "Good",
+    "buildability_blockers": []
+  },
+  "evidence": [
+    {
+      "field": "category",
+      "url": "https://developer.salesforce.com/docs/atlas.en.api.meta/api/intro_what_is_api.htm",
+      "title": "Salesforce Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T08:16:06.337884Z"
+    },
+    {
+      "field": "developer_access",
+      "url": "https://developer.salesforce.com/docs/atlas.en.api.meta/api/intro_what_is_api.htm",
+      "title": "Salesforce Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T08:16:06.337884Z"
+    },
+    {
+      "field": "authentication",
+      "url": "https://developer.salesforce.com/docs/atlas.en.api.meta/api/intro_what_is_api.htm",
+      "title": "Salesforce Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T08:16:06.337884Z"
+    },
+    {
+      "field": "api_types",
+      "url": "https://developer.salesforce.com/docs/atlas.en.api.meta/api/intro_what_is_api.htm",
+      "title": "Salesforce Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T08:16:06.337884Z"
+    },
+    {
+      "field": "api_surface",
+      "url": "https://developer.salesforce.com/docs/atlas.en.api.meta/api/intro_what_is_api.htm",
+      "title": "Salesforce Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T08:16:06.337884Z"
+    },
+    {
+      "field": "buildability_verdict",
+      "url": "https://developer.salesforce.com/docs/atlas.en.api.meta/api/intro_what_is_api.htm",
+      "title": "Salesforce Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T08:16:06.337884Z"
+    },
+    {
+      "field": "buildability_blockers",
+      "url": "https://developer.salesforce.com/docs/atlas.en.api.meta/api/intro_what_is_api.htm",
+      "title": "Salesforce Developer Documentation",
+      "source_type": "Official Docs",
+      "retrieved_at": "2026-07-09T08:16:06.337884Z"
+    }
+  ],
+  "verification": {
+    "status": "PASS",
+    "checks": {
+      "evidence_present": true
+    },
+    "verified_at": "2026-07-09T08:16:06.337884Z"
+  },
+  "confidence": {
+    "score": 95.0
+  },
+  "buildability": {
+    "verdict": "Good",
+    "score": 100,
+    "blockers": [],
+    "reasoning": "Pipeline verification complete."
+  }
+}
