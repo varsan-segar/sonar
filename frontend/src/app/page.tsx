@@ -425,7 +425,7 @@ export default function CaseStudyPage() {
                 <div className="space-y-4">
                   <h2 className="text-2xl font-semibold tracking-tight">The Proof & Source Code</h2>
                   <p className={`text-sm ${textSecondary} max-w-sm leading-relaxed`}>
-                    This dynamic case study is entirely driven by the Sonar LangGraph architecture. Zero mock data is used. Clone the repository and execute the orchestrator locally to watch the multi-agent swarm autonomously research, extract, and verify these developer ecosystems in real-time.
+                    Clone the repository and execute the orchestrator locally to watch the multi-agent swarm autonomously research, extract, and verify these developer ecosystems in real-time.
                   </p>
                 </div>
                 
