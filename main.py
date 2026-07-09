@@ -13,8 +13,17 @@ from sonar.agents.pulse import PulseAgent
 from sonar.studio import Studio
 from sonar.config import BASE_DIR
 
-logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(name)s: %(message)s")
+# Configure clean logging
+logging.basicConfig(level=logging.WARNING, format="%(asctime)s [%(levelname)s] %(name)s: %(message)s")
 logger = logging.getLogger(__name__)
+logger.setLevel(logging.INFO)
+
+# Ensure all our custom agents log at INFO level
+logging.getLogger("sonar").setLevel(logging.INFO)
+
+# Suppress external library noise
+logging.getLogger("composio").setLevel(logging.ERROR)
+logging.getLogger("httpx").setLevel(logging.WARNING)
 
 def load_dataset(limit: int = 0) -> List[Dict[str, str]]:
     dataset_path = BASE_DIR / "data" / "dataset.json"
@@ -32,7 +41,7 @@ def main():
     limit = 0 if args.apps.lower() == "all" else int(args.apps)
     dataset = load_dataset(limit)
     
-    logger.info(f"Starting Atlas pipeline for {len(dataset)} applications...")
+    logger.info(f"Starting Sonar pipeline for {len(dataset)} applications...")
     
     # Initialize components
     orchestrator = SonarGraph()
@@ -67,13 +76,13 @@ def main():
 
     # 2. Run Pulse (Analytics & Insights)
     logger.info("Running Pulse Analytics...")
-    analytics = pulse.process(verified_records)
+    pulse_analytics = pulse.process(verified_records)
 
-    # 3. Generate Studio Output (Frontend JSON payload)
-    logger.info("Generating Studio Case Study Output...")
-    studio.generate_case_study_data(verified_records, analytics)
+    # 3. Generate Final JSON for Frontend
+    logger.info("Generating Next.js Case Study Output...")
+    studio.generate_case_study_data(verified_records, pulse_analytics)
     
-    logger.info("Atlas pipeline completed successfully.")
+    logger.info("Sonar pipeline completed successfully.")
 
 if __name__ == "__main__":
     main()
