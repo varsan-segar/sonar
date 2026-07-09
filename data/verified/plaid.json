@@ -27,49 +27,49 @@
       "url": "https://plaid.com/docs/api/",
       "title": "Plaid Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:01.609304Z"
+      "retrieved_at": "2026-07-09T09:18:59.056747Z"
     },
     {
       "field": "developer_access",
       "url": "https://plaid.com/docs/api/",
       "title": "Plaid Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:01.609304Z"
+      "retrieved_at": "2026-07-09T09:18:59.056747Z"
     },
     {
       "field": "authentication",
       "url": "https://plaid.com/docs/api/",
       "title": "Plaid Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:01.609304Z"
+      "retrieved_at": "2026-07-09T09:18:59.056747Z"
     },
     {
       "field": "api_types",
       "url": "https://plaid.com/docs/api/",
       "title": "Plaid Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:01.609304Z"
+      "retrieved_at": "2026-07-09T09:18:59.056747Z"
     },
     {
       "field": "api_surface",
       "url": "https://plaid.com/docs/api/",
       "title": "Plaid Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:01.609304Z"
+      "retrieved_at": "2026-07-09T09:18:59.056747Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://plaid.com/docs/api/",
       "title": "Plaid Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:01.609304Z"
+      "retrieved_at": "2026-07-09T09:18:59.056747Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://plaid.com/docs/api/",
       "title": "Plaid Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:01.609304Z"
+      "retrieved_at": "2026-07-09T09:18:59.056747Z"
     }
   ],
   "verification": {
@@ -77,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:51:01.609304Z"
+    "verified_at": "2026-07-09T09:18:59.058079Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 90.0
   },
   "buildability": {
     "verdict": "Good",

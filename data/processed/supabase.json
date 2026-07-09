@@ -29,49 +29,49 @@
       "url": "https://supabase.com/docs/reference/javascript",
       "title": "Supabase Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:25.410785Z"
+      "retrieved_at": "2026-07-09T09:18:16.040132Z"
     },
     {
       "field": "developer_access",
       "url": "https://supabase.com/docs/reference/javascript",
       "title": "Supabase Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:25.410785Z"
+      "retrieved_at": "2026-07-09T09:18:16.040132Z"
     },
     {
       "field": "authentication",
       "url": "https://supabase.com/docs/reference/javascript",
       "title": "Supabase Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:25.410785Z"
+      "retrieved_at": "2026-07-09T09:18:16.040132Z"
     },
     {
       "field": "api_types",
       "url": "https://supabase.com/docs/reference/javascript",
       "title": "Supabase Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:25.410785Z"
+      "retrieved_at": "2026-07-09T09:18:16.040132Z"
     },
     {
       "field": "api_surface",
       "url": "https://supabase.com/docs/reference/javascript",
       "title": "Supabase Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:25.410785Z"
+      "retrieved_at": "2026-07-09T09:18:16.040132Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://supabase.com/docs/reference/javascript",
       "title": "Supabase Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:25.410785Z"
+      "retrieved_at": "2026-07-09T09:18:16.040132Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://supabase.com/docs/reference/javascript",
       "title": "Supabase Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:25.410785Z"
+      "retrieved_at": "2026-07-09T09:18:16.040132Z"
     }
   ],
   "verification": {
@@ -79,12 +79,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:50:25.410785Z"
+    "verified_at": "2026-07-09T09:18:16.043553Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 90.0
   },
   "buildability": {
     "verdict": "Good",

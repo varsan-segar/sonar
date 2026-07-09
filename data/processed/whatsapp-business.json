@@ -9,7 +9,7 @@
   ],
   "extracted_data": {
     "category": "Messaging",
-    "developer_access": "Contact Sales",
+    "developer_access": "Self Serve",
     "authentication": [
       "OAuth2",
       "API Key"
@@ -19,10 +19,7 @@
     ],
     "api_surface": "Medium",
     "buildability_verdict": "Good",
-    "buildability_blockers": [
-      "Limited access for non-business accounts",
-      "Approval required for certain features"
-    ]
+    "buildability_blockers": []
   },
   "evidence": [
     {
@@ -30,49 +27,49 @@
       "url": "https://developers.facebook.com/docs/whatsapp",
       "title": "WhatsApp Business Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:10.106404Z"
+      "retrieved_at": "2026-07-09T09:16:43.676739Z"
     },
     {
       "field": "developer_access",
       "url": "https://developers.facebook.com/docs/whatsapp",
       "title": "WhatsApp Business Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:10.106404Z"
+      "retrieved_at": "2026-07-09T09:16:43.676739Z"
     },
     {
       "field": "authentication",
       "url": "https://developers.facebook.com/docs/whatsapp",
       "title": "WhatsApp Business Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:10.106404Z"
+      "retrieved_at": "2026-07-09T09:16:43.676739Z"
     },
     {
       "field": "api_types",
       "url": "https://developers.facebook.com/docs/whatsapp",
       "title": "WhatsApp Business Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:10.106404Z"
+      "retrieved_at": "2026-07-09T09:16:43.676739Z"
     },
     {
       "field": "api_surface",
       "url": "https://developers.facebook.com/docs/whatsapp",
       "title": "WhatsApp Business Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:10.106404Z"
+      "retrieved_at": "2026-07-09T09:16:43.676739Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://developers.facebook.com/docs/whatsapp",
       "title": "WhatsApp Business Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:10.106404Z"
+      "retrieved_at": "2026-07-09T09:16:43.676739Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://developers.facebook.com/docs/whatsapp",
       "title": "WhatsApp Business Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:10.106404Z"
+      "retrieved_at": "2026-07-09T09:16:43.676739Z"
     }
   ],
   "verification": {
@@ -80,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:49:10.107397Z"
+    "verified_at": "2026-07-09T09:16:43.677862Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 90.0
   },
   "buildability": {
     "verdict": "Good",

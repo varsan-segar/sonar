@@ -19,10 +19,7 @@
     ],
     "api_surface": "Medium",
     "buildability_verdict": "Good",
-    "buildability_blockers": [
-      "Limited documentation",
-      "Approval for API access"
-    ]
+    "buildability_blockers": []
   },
   "evidence": [
     {
@@ -30,49 +27,49 @@
       "url": "https://docs.reducto.ai/",
       "title": "Reducto Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:27.528514Z"
+      "retrieved_at": "2026-07-09T09:19:31.411194Z"
     },
     {
       "field": "developer_access",
       "url": "https://docs.reducto.ai/",
       "title": "Reducto Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:27.528514Z"
+      "retrieved_at": "2026-07-09T09:19:31.411194Z"
     },
     {
       "field": "authentication",
       "url": "https://docs.reducto.ai/",
       "title": "Reducto Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:27.528514Z"
+      "retrieved_at": "2026-07-09T09:19:31.411194Z"
     },
     {
       "field": "api_types",
       "url": "https://docs.reducto.ai/",
       "title": "Reducto Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:27.528514Z"
+      "retrieved_at": "2026-07-09T09:19:31.416237Z"
     },
     {
       "field": "api_surface",
       "url": "https://docs.reducto.ai/",
       "title": "Reducto Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:27.528514Z"
+      "retrieved_at": "2026-07-09T09:19:31.416237Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://docs.reducto.ai/",
       "title": "Reducto Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:27.528514Z"
+      "retrieved_at": "2026-07-09T09:19:31.416237Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://docs.reducto.ai/",
       "title": "Reducto Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:27.528514Z"
+      "retrieved_at": "2026-07-09T09:19:31.416237Z"
     }
   ],
   "verification": {
@@ -80,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:51:27.528514Z"
+    "verified_at": "2026-07-09T09:19:31.416237Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 85.0
   },
   "buildability": {
     "verdict": "Good",

@@ -11,6 +11,7 @@
     "category": "Collaboration",
     "developer_access": "Contact Sales",
     "authentication": [
+      "OAuth2",
       "API Key"
     ],
     "api_types": [
@@ -18,9 +19,7 @@
     ],
     "api_surface": "Medium",
     "buildability_verdict": "Good",
-    "buildability_blockers": [
-      "Limited documentation availability"
-    ]
+    "buildability_blockers": []
   },
   "evidence": [
     {
@@ -28,49 +27,49 @@
       "url": "https://consensus.app/docs/api",
       "title": "Consensus Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:25.501702Z"
+      "retrieved_at": "2026-07-09T09:19:28.752504Z"
     },
     {
       "field": "developer_access",
       "url": "https://consensus.app/docs/api",
       "title": "Consensus Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:25.501702Z"
+      "retrieved_at": "2026-07-09T09:19:28.752504Z"
     },
     {
       "field": "authentication",
       "url": "https://consensus.app/docs/api",
       "title": "Consensus Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:25.501702Z"
+      "retrieved_at": "2026-07-09T09:19:28.752504Z"
     },
     {
       "field": "api_types",
       "url": "https://consensus.app/docs/api",
       "title": "Consensus Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:25.501702Z"
+      "retrieved_at": "2026-07-09T09:19:28.752504Z"
     },
     {
       "field": "api_surface",
       "url": "https://consensus.app/docs/api",
       "title": "Consensus Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:25.501702Z"
+      "retrieved_at": "2026-07-09T09:19:28.752504Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://consensus.app/docs/api",
       "title": "Consensus Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:25.501702Z"
+      "retrieved_at": "2026-07-09T09:19:28.752504Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://consensus.app/docs/api",
       "title": "Consensus Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:25.501702Z"
+      "retrieved_at": "2026-07-09T09:19:28.752504Z"
     }
   ],
   "verification": {
@@ -78,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:51:25.501702Z"
+    "verified_at": "2026-07-09T09:19:28.754451Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 85.0
   },
   "buildability": {
     "verdict": "Good",

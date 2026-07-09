@@ -27,49 +27,49 @@
       "url": "https://www.twilio.com/docs/usage/api",
       "title": "Twilio Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:56.440268Z"
+      "retrieved_at": "2026-07-09T09:16:28.557178Z"
     },
     {
       "field": "developer_access",
       "url": "https://www.twilio.com/docs/usage/api",
       "title": "Twilio Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:56.440268Z"
+      "retrieved_at": "2026-07-09T09:16:28.557178Z"
     },
     {
       "field": "authentication",
       "url": "https://www.twilio.com/docs/usage/api",
       "title": "Twilio Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:56.440268Z"
+      "retrieved_at": "2026-07-09T09:16:28.557178Z"
     },
     {
       "field": "api_types",
       "url": "https://www.twilio.com/docs/usage/api",
       "title": "Twilio Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:56.440268Z"
+      "retrieved_at": "2026-07-09T09:16:28.557178Z"
     },
     {
       "field": "api_surface",
       "url": "https://www.twilio.com/docs/usage/api",
       "title": "Twilio Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:56.440268Z"
+      "retrieved_at": "2026-07-09T09:16:28.557178Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://www.twilio.com/docs/usage/api",
       "title": "Twilio Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:56.440268Z"
+      "retrieved_at": "2026-07-09T09:16:28.557178Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://www.twilio.com/docs/usage/api",
       "title": "Twilio Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:56.440268Z"
+      "retrieved_at": "2026-07-09T09:16:28.557178Z"
     }
   ],
   "verification": {
@@ -77,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:48:56.440268Z"
+    "verified_at": "2026-07-09T09:16:28.562528Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 95.0
   },
   "buildability": {
     "verdict": "Good",

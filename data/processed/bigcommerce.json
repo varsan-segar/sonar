@@ -17,7 +17,7 @@
     "api_types": [
       "REST"
     ],
-    "api_surface": "Medium",
+    "api_surface": "Large",
     "buildability_verdict": "Good",
     "buildability_blockers": []
   },
@@ -27,49 +27,49 @@
       "url": "https://developer.bigcommerce.com/",
       "title": "BigCommerce Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:40.475443Z"
+      "retrieved_at": "2026-07-09T09:17:20.916417Z"
     },
     {
       "field": "developer_access",
       "url": "https://developer.bigcommerce.com/",
       "title": "BigCommerce Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:40.475443Z"
+      "retrieved_at": "2026-07-09T09:17:20.916417Z"
     },
     {
       "field": "authentication",
       "url": "https://developer.bigcommerce.com/",
       "title": "BigCommerce Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:40.475443Z"
+      "retrieved_at": "2026-07-09T09:17:20.916417Z"
     },
     {
       "field": "api_types",
       "url": "https://developer.bigcommerce.com/",
       "title": "BigCommerce Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:40.475443Z"
+      "retrieved_at": "2026-07-09T09:17:20.916417Z"
     },
     {
       "field": "api_surface",
       "url": "https://developer.bigcommerce.com/",
       "title": "BigCommerce Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:40.475443Z"
+      "retrieved_at": "2026-07-09T09:17:20.916417Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://developer.bigcommerce.com/",
       "title": "BigCommerce Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:40.475443Z"
+      "retrieved_at": "2026-07-09T09:17:20.916417Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://developer.bigcommerce.com/",
       "title": "BigCommerce Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:40.475443Z"
+      "retrieved_at": "2026-07-09T09:17:20.916417Z"
     }
   ],
   "verification": {
@@ -77,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:49:40.475443Z"
+    "verified_at": "2026-07-09T09:17:20.917061Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 90.0
   },
   "buildability": {
     "verdict": "Good",

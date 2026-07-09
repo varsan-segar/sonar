@@ -27,49 +27,49 @@
       "url": "https://api-docs.ecwid.com",
       "title": "Ecwid Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:48.393939Z"
+      "retrieved_at": "2026-07-09T09:17:31.608820Z"
     },
     {
       "field": "developer_access",
       "url": "https://api-docs.ecwid.com",
       "title": "Ecwid Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:48.393939Z"
+      "retrieved_at": "2026-07-09T09:17:31.608820Z"
     },
     {
       "field": "authentication",
       "url": "https://api-docs.ecwid.com",
       "title": "Ecwid Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:48.393939Z"
+      "retrieved_at": "2026-07-09T09:17:31.608820Z"
     },
     {
       "field": "api_types",
       "url": "https://api-docs.ecwid.com",
       "title": "Ecwid Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:48.393939Z"
+      "retrieved_at": "2026-07-09T09:17:31.608820Z"
     },
     {
       "field": "api_surface",
       "url": "https://api-docs.ecwid.com",
       "title": "Ecwid Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:48.393939Z"
+      "retrieved_at": "2026-07-09T09:17:31.608820Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://api-docs.ecwid.com",
       "title": "Ecwid Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:48.393939Z"
+      "retrieved_at": "2026-07-09T09:17:31.608820Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://api-docs.ecwid.com",
       "title": "Ecwid Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:48.393939Z"
+      "retrieved_at": "2026-07-09T09:17:31.608820Z"
     }
   ],
   "verification": {
@@ -77,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:49:48.393939Z"
+    "verified_at": "2026-07-09T09:17:31.609845Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 90.0
   },
   "buildability": {
     "verdict": "Good",

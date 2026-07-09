@@ -19,10 +19,7 @@
     ],
     "api_surface": "Medium",
     "buildability_verdict": "Good",
-    "buildability_blockers": [
-      "Limited documentation on advanced features",
-      "Rate limits on API usage"
-    ]
+    "buildability_blockers": []
   },
   "evidence": [
     {
@@ -30,49 +27,49 @@
       "url": "https://coda.io/developers/apis/v1",
       "title": "Coda Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:53.720214Z"
+      "retrieved_at": "2026-07-09T09:18:49.326222Z"
     },
     {
       "field": "developer_access",
       "url": "https://coda.io/developers/apis/v1",
       "title": "Coda Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:53.720214Z"
+      "retrieved_at": "2026-07-09T09:18:49.326222Z"
     },
     {
       "field": "authentication",
       "url": "https://coda.io/developers/apis/v1",
       "title": "Coda Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:53.720214Z"
+      "retrieved_at": "2026-07-09T09:18:49.326222Z"
     },
     {
       "field": "api_types",
       "url": "https://coda.io/developers/apis/v1",
       "title": "Coda Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:53.720214Z"
+      "retrieved_at": "2026-07-09T09:18:49.326222Z"
     },
     {
       "field": "api_surface",
       "url": "https://coda.io/developers/apis/v1",
       "title": "Coda Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:53.720214Z"
+      "retrieved_at": "2026-07-09T09:18:49.326222Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://coda.io/developers/apis/v1",
       "title": "Coda Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:53.720214Z"
+      "retrieved_at": "2026-07-09T09:18:49.326222Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://coda.io/developers/apis/v1",
       "title": "Coda Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:53.720214Z"
+      "retrieved_at": "2026-07-09T09:18:49.326222Z"
     }
   ],
   "verification": {
@@ -80,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:50:53.721232Z"
+    "verified_at": "2026-07-09T09:18:49.328266Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 90.0
   },
   "buildability": {
     "verdict": "Good",

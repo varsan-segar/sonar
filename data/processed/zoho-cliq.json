@@ -19,10 +19,7 @@
     ],
     "api_surface": "Medium",
     "buildability_verdict": "Good",
-    "buildability_blockers": [
-      "Limited documentation on specific use cases",
-      "Potential rate limits on API calls"
-    ]
+    "buildability_blockers": []
   },
   "evidence": [
     {
@@ -30,49 +27,49 @@
       "url": "https://www.zoho.com/cliq/developer/",
       "title": "Zoho Cliq Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:58.753553Z"
+      "retrieved_at": "2026-07-09T09:16:31.177507Z"
     },
     {
       "field": "developer_access",
       "url": "https://www.zoho.com/cliq/developer/",
       "title": "Zoho Cliq Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:58.753553Z"
+      "retrieved_at": "2026-07-09T09:16:31.177507Z"
     },
     {
       "field": "authentication",
       "url": "https://www.zoho.com/cliq/developer/",
       "title": "Zoho Cliq Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:58.753553Z"
+      "retrieved_at": "2026-07-09T09:16:31.177507Z"
     },
     {
       "field": "api_types",
       "url": "https://www.zoho.com/cliq/developer/",
       "title": "Zoho Cliq Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:58.753553Z"
+      "retrieved_at": "2026-07-09T09:16:31.177507Z"
     },
     {
       "field": "api_surface",
       "url": "https://www.zoho.com/cliq/developer/",
       "title": "Zoho Cliq Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:58.753553Z"
+      "retrieved_at": "2026-07-09T09:16:31.177507Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://www.zoho.com/cliq/developer/",
       "title": "Zoho Cliq Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:58.753553Z"
+      "retrieved_at": "2026-07-09T09:16:31.177507Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://www.zoho.com/cliq/developer/",
       "title": "Zoho Cliq Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:58.753553Z"
+      "retrieved_at": "2026-07-09T09:16:31.177507Z"
     }
   ],
   "verification": {
@@ -80,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:48:58.753553Z"
+    "verified_at": "2026-07-09T09:16:31.182360Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 85.0
   },
   "buildability": {
     "verdict": "Good",

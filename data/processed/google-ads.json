@@ -3,7 +3,7 @@
   "website": "developers.google.com/google-ads",
   "discovered_urls": [
     {
-      "url": "https://developers.google.com/google-ads",
+      "url": "https://developers.google.com/google-ads/api/docs/start",
       "title": "Google Ads Developer Documentation"
     }
   ],
@@ -24,52 +24,52 @@
   "evidence": [
     {
       "field": "category",
-      "url": "https://developers.google.com/google-ads",
+      "url": "https://developers.google.com/google-ads/api/docs/start",
       "title": "Google Ads Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:15.802784Z"
+      "retrieved_at": "2026-07-09T09:16:50.747093Z"
     },
     {
       "field": "developer_access",
-      "url": "https://developers.google.com/google-ads",
+      "url": "https://developers.google.com/google-ads/api/docs/start",
       "title": "Google Ads Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:15.802784Z"
+      "retrieved_at": "2026-07-09T09:16:50.747093Z"
     },
     {
       "field": "authentication",
-      "url": "https://developers.google.com/google-ads",
+      "url": "https://developers.google.com/google-ads/api/docs/start",
       "title": "Google Ads Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:15.802784Z"
+      "retrieved_at": "2026-07-09T09:16:50.747093Z"
     },
     {
       "field": "api_types",
-      "url": "https://developers.google.com/google-ads",
+      "url": "https://developers.google.com/google-ads/api/docs/start",
       "title": "Google Ads Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:15.802784Z"
+      "retrieved_at": "2026-07-09T09:16:50.747093Z"
     },
     {
       "field": "api_surface",
-      "url": "https://developers.google.com/google-ads",
+      "url": "https://developers.google.com/google-ads/api/docs/start",
       "title": "Google Ads Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:15.802784Z"
+      "retrieved_at": "2026-07-09T09:16:50.747093Z"
     },
     {
       "field": "buildability_verdict",
-      "url": "https://developers.google.com/google-ads",
+      "url": "https://developers.google.com/google-ads/api/docs/start",
       "title": "Google Ads Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:15.802784Z"
+      "retrieved_at": "2026-07-09T09:16:50.747093Z"
     },
     {
       "field": "buildability_blockers",
-      "url": "https://developers.google.com/google-ads",
+      "url": "https://developers.google.com/google-ads/api/docs/start",
       "title": "Google Ads Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:15.802784Z"
+      "retrieved_at": "2026-07-09T09:16:50.747093Z"
     }
   ],
   "verification": {
@@ -77,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:49:15.802784Z"
+    "verified_at": "2026-07-09T09:16:50.748032Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 95.0
   },
   "buildability": {
     "verdict": "Good",

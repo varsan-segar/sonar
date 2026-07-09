@@ -10,7 +10,8 @@ import {
   Box,
   Layers,
   Sun,
-  Moon
+  Moon,
+  Info
 } from "lucide-react";
 
 export default function CaseStudyPage() {
@@ -242,10 +243,26 @@ export default function CaseStudyPage() {
                     <thead className={`${bgMain} border-b ${borderSubtle} font-mono text-[10px] uppercase tracking-widest ${textSecondary}`}>
                       <tr>
                         <th className="px-6 py-4 font-normal">Application</th>
-                        <th className="px-6 py-4 font-normal">Authentication</th>
-                        <th className="px-6 py-4 font-normal">Access Model</th>
-                        <th className="px-6 py-4 font-normal">API Surface</th>
-                        <th className="px-6 py-4 font-normal">Verdict</th>
+                        <th className="px-6 py-4 font-normal">
+                          <div className="flex items-center gap-1.5" title="The specific protocols required to authenticate with the API (e.g., OAuth2, API Key, Basic).">
+                            Authentication <Info className={`w-3 h-3 ${textMuted} hover:text-black dark:hover:text-white transition-colors cursor-help`} />
+                          </div>
+                        </th>
+                        <th className="px-6 py-4 font-normal">
+                          <div className="flex items-center gap-1.5" title="Whether the API is Self-Serve (developer can sign up freely) or Gated (requires sales contact/partnership).">
+                            Access Model <Info className={`w-3 h-3 ${textMuted} hover:text-black dark:hover:text-white transition-colors cursor-help`} />
+                          </div>
+                        </th>
+                        <th className="px-6 py-4 font-normal">
+                          <div className="flex items-center gap-1.5" title="The architectural styles of the API documented (e.g., REST, GraphQL, SOAP, Webhooks).">
+                            API Surface <Info className={`w-3 h-3 ${textMuted} hover:text-black dark:hover:text-white transition-colors cursor-help`} />
+                          </div>
+                        </th>
+                        <th className="px-6 py-4 font-normal">
+                          <div className="flex items-center gap-1.5" title="Buildability Verdict: Can an agent toolkit be built for this today? (Good, Needs Human, Not Feasible).">
+                            Verdict <Info className={`w-3 h-3 ${textMuted} hover:text-black dark:hover:text-white transition-colors cursor-help`} />
+                          </div>
+                        </th>
                         <th className="px-6 py-4 font-normal">Evidence</th>
                       </tr>
                     </thead>
@@ -374,11 +391,17 @@ export default function CaseStudyPage() {
                 </p>
                 <div className={`pt-6 font-mono text-xs ${cardBg} border ${borderSubtle} rounded-lg p-5`}>
                   <div className={`flex justify-between py-2 border-b border-dashed border-neutral-500/30`}>
-                    <span className={textMuted}>RAW_ACCURACY</span>
+                    <div className="flex items-center gap-1.5" title="The initial accuracy confidence reported by the Miner Agent based solely on its raw extraction of the documentation schema.">
+                      <span className={textMuted}>RAW_ACCURACY</span>
+                      <Info className={`w-3 h-3 ${textMuted} hover:text-black dark:hover:text-white transition-colors cursor-help`} />
+                    </div>
                     <span className={textPrimary}>{data.analytics?.raw_accuracy || "0.0%"}</span>
                   </div>
                   <div className={`flex justify-between py-2 pt-4`}>
-                    <span className={textMuted}>VERIFIED_ACCURACY</span>
+                    <div className="flex items-center gap-1.5" title="The final accuracy after the Sentinel Agent cross-checks the extracted data against the actual source URLs bound by the Anchor Agent.">
+                      <span className={textMuted}>VERIFIED_ACCURACY</span>
+                      <Info className={`w-3 h-3 ${textMuted} hover:text-black dark:hover:text-white transition-colors cursor-help`} />
+                    </div>
                     <span className="text-emerald-500">{data.analytics?.verified_accuracy || "0.0%"}</span>
                   </div>
                 </div>

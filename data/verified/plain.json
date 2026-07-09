@@ -27,49 +27,49 @@
       "url": "https://plain.com/docs/api",
       "title": "Plain Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:46.442892Z"
+      "retrieved_at": "2026-07-09T09:16:16.751445Z"
     },
     {
       "field": "developer_access",
       "url": "https://plain.com/docs/api",
       "title": "Plain Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:46.442892Z"
+      "retrieved_at": "2026-07-09T09:16:16.751445Z"
     },
     {
       "field": "authentication",
       "url": "https://plain.com/docs/api",
       "title": "Plain Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:46.442892Z"
+      "retrieved_at": "2026-07-09T09:16:16.751445Z"
     },
     {
       "field": "api_types",
       "url": "https://plain.com/docs/api",
       "title": "Plain Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:46.442892Z"
+      "retrieved_at": "2026-07-09T09:16:16.751445Z"
     },
     {
       "field": "api_surface",
       "url": "https://plain.com/docs/api",
       "title": "Plain Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:46.442892Z"
+      "retrieved_at": "2026-07-09T09:16:16.751445Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://plain.com/docs/api",
       "title": "Plain Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:46.442892Z"
+      "retrieved_at": "2026-07-09T09:16:16.751445Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://plain.com/docs/api",
       "title": "Plain Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:46.442892Z"
+      "retrieved_at": "2026-07-09T09:16:16.751445Z"
     }
   ],
   "verification": {
@@ -77,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:48:46.442892Z"
+    "verified_at": "2026-07-09T09:16:16.751445Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 85.0
   },
   "buildability": {
     "verdict": "Good",

@@ -27,49 +27,49 @@
       "url": "https://developers.freshdesk.com/api/",
       "title": "Freshdesk Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:38.886666Z"
+      "retrieved_at": "2026-07-09T09:16:07.531992Z"
     },
     {
       "field": "developer_access",
       "url": "https://developers.freshdesk.com/api/",
       "title": "Freshdesk Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:38.886666Z"
+      "retrieved_at": "2026-07-09T09:16:07.531992Z"
     },
     {
       "field": "authentication",
       "url": "https://developers.freshdesk.com/api/",
       "title": "Freshdesk Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:38.886666Z"
+      "retrieved_at": "2026-07-09T09:16:07.531992Z"
     },
     {
       "field": "api_types",
       "url": "https://developers.freshdesk.com/api/",
       "title": "Freshdesk Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:38.886666Z"
+      "retrieved_at": "2026-07-09T09:16:07.531992Z"
     },
     {
       "field": "api_surface",
       "url": "https://developers.freshdesk.com/api/",
       "title": "Freshdesk Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:38.886666Z"
+      "retrieved_at": "2026-07-09T09:16:07.531992Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://developers.freshdesk.com/api/",
       "title": "Freshdesk Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:38.886666Z"
+      "retrieved_at": "2026-07-09T09:16:07.531992Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://developers.freshdesk.com/api/",
       "title": "Freshdesk Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:38.886666Z"
+      "retrieved_at": "2026-07-09T09:16:07.531992Z"
     }
   ],
   "verification": {
@@ -77,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:48:38.886666Z"
+    "verified_at": "2026-07-09T09:16:07.532913Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 90.0
   },
   "buildability": {
     "verdict": "Good",

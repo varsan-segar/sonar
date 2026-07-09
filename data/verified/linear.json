@@ -27,49 +27,49 @@
       "url": "https://developers.linear.app/docs/graphql/getting-started",
       "title": "Linear Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:42.517085Z"
+      "retrieved_at": "2026-07-09T09:18:36.828355Z"
     },
     {
       "field": "developer_access",
       "url": "https://developers.linear.app/docs/graphql/getting-started",
       "title": "Linear Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:42.517085Z"
+      "retrieved_at": "2026-07-09T09:18:36.828355Z"
     },
     {
       "field": "authentication",
       "url": "https://developers.linear.app/docs/graphql/getting-started",
       "title": "Linear Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:42.517085Z"
+      "retrieved_at": "2026-07-09T09:18:36.828355Z"
     },
     {
       "field": "api_types",
       "url": "https://developers.linear.app/docs/graphql/getting-started",
       "title": "Linear Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:42.517085Z"
+      "retrieved_at": "2026-07-09T09:18:36.828355Z"
     },
     {
       "field": "api_surface",
       "url": "https://developers.linear.app/docs/graphql/getting-started",
       "title": "Linear Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:42.517085Z"
+      "retrieved_at": "2026-07-09T09:18:36.828355Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://developers.linear.app/docs/graphql/getting-started",
       "title": "Linear Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:42.517085Z"
+      "retrieved_at": "2026-07-09T09:18:36.828355Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://developers.linear.app/docs/graphql/getting-started",
       "title": "Linear Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:42.517085Z"
+      "retrieved_at": "2026-07-09T09:18:36.828355Z"
     }
   ],
   "verification": {
@@ -77,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:50:42.517085Z"
+    "verified_at": "2026-07-09T09:18:36.828355Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 90.0
   },
   "buildability": {
     "verdict": "Good",

@@ -3,7 +3,7 @@
   "website": "ahrefs.com/api",
   "discovered_urls": [
     {
-      "url": "https://ahrefs.com/api/docs",
+      "url": "https://ahrefs.com/api/documentation",
       "title": "Ahrefs Developer Documentation"
     }
   ],
@@ -23,52 +23,52 @@
   "evidence": [
     {
       "field": "category",
-      "url": "https://ahrefs.com/api/docs",
+      "url": "https://ahrefs.com/api/documentation",
       "title": "Ahrefs Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:00.555767Z"
+      "retrieved_at": "2026-07-09T09:17:47.610532Z"
     },
     {
       "field": "developer_access",
-      "url": "https://ahrefs.com/api/docs",
+      "url": "https://ahrefs.com/api/documentation",
       "title": "Ahrefs Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:00.555767Z"
+      "retrieved_at": "2026-07-09T09:17:47.610532Z"
     },
     {
       "field": "authentication",
-      "url": "https://ahrefs.com/api/docs",
+      "url": "https://ahrefs.com/api/documentation",
       "title": "Ahrefs Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:00.555767Z"
+      "retrieved_at": "2026-07-09T09:17:47.610532Z"
     },
     {
       "field": "api_types",
-      "url": "https://ahrefs.com/api/docs",
+      "url": "https://ahrefs.com/api/documentation",
       "title": "Ahrefs Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:00.555767Z"
+      "retrieved_at": "2026-07-09T09:17:47.610532Z"
     },
     {
       "field": "api_surface",
-      "url": "https://ahrefs.com/api/docs",
+      "url": "https://ahrefs.com/api/documentation",
       "title": "Ahrefs Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:00.555767Z"
+      "retrieved_at": "2026-07-09T09:17:47.610532Z"
     },
     {
       "field": "buildability_verdict",
-      "url": "https://ahrefs.com/api/docs",
+      "url": "https://ahrefs.com/api/documentation",
       "title": "Ahrefs Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:00.555767Z"
+      "retrieved_at": "2026-07-09T09:17:47.610532Z"
     },
     {
       "field": "buildability_blockers",
-      "url": "https://ahrefs.com/api/docs",
+      "url": "https://ahrefs.com/api/documentation",
       "title": "Ahrefs Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:00.555767Z"
+      "retrieved_at": "2026-07-09T09:17:47.610532Z"
     }
   ],
   "verification": {
@@ -76,12 +76,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:50:00.555767Z"
+    "verified_at": "2026-07-09T09:17:47.610532Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 90.0
   },
   "buildability": {
     "verdict": "Good",

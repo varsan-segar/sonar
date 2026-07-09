@@ -3,7 +3,7 @@
   "website": "salesforce.com",
   "discovered_urls": [
     {
-      "url": "https://developer.salesforce.com/docs/atlas.en.api.meta/api/intro_what_is_api.htm",
+      "url": "https://developer.salesforce.com/docs/atlas.en.api_rest.meta/api_rest/intro_what_is_rest_api.htm",
       "title": "Salesforce Developer Documentation"
     }
   ],
@@ -27,52 +27,52 @@
   "evidence": [
     {
       "field": "category",
-      "url": "https://developer.salesforce.com/docs/atlas.en.api.meta/api/intro_what_is_api.htm",
+      "url": "https://developer.salesforce.com/docs/atlas.en.api_rest.meta/api_rest/intro_what_is_rest_api.htm",
       "title": "Salesforce Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T08:16:06.337884Z"
+      "retrieved_at": "2026-07-09T09:15:39.222586Z"
     },
     {
       "field": "developer_access",
-      "url": "https://developer.salesforce.com/docs/atlas.en.api.meta/api/intro_what_is_api.htm",
+      "url": "https://developer.salesforce.com/docs/atlas.en.api_rest.meta/api_rest/intro_what_is_rest_api.htm",
       "title": "Salesforce Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T08:16:06.337884Z"
+      "retrieved_at": "2026-07-09T09:15:39.222586Z"
     },
     {
       "field": "authentication",
-      "url": "https://developer.salesforce.com/docs/atlas.en.api.meta/api/intro_what_is_api.htm",
+      "url": "https://developer.salesforce.com/docs/atlas.en.api_rest.meta/api_rest/intro_what_is_rest_api.htm",
       "title": "Salesforce Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T08:16:06.337884Z"
+      "retrieved_at": "2026-07-09T09:15:39.222586Z"
     },
     {
       "field": "api_types",
-      "url": "https://developer.salesforce.com/docs/atlas.en.api.meta/api/intro_what_is_api.htm",
+      "url": "https://developer.salesforce.com/docs/atlas.en.api_rest.meta/api_rest/intro_what_is_rest_api.htm",
       "title": "Salesforce Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T08:16:06.337884Z"
+      "retrieved_at": "2026-07-09T09:15:39.222586Z"
     },
     {
       "field": "api_surface",
-      "url": "https://developer.salesforce.com/docs/atlas.en.api.meta/api/intro_what_is_api.htm",
+      "url": "https://developer.salesforce.com/docs/atlas.en.api_rest.meta/api_rest/intro_what_is_rest_api.htm",
       "title": "Salesforce Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T08:16:06.337884Z"
+      "retrieved_at": "2026-07-09T09:15:39.222586Z"
     },
     {
       "field": "buildability_verdict",
-      "url": "https://developer.salesforce.com/docs/atlas.en.api.meta/api/intro_what_is_api.htm",
+      "url": "https://developer.salesforce.com/docs/atlas.en.api_rest.meta/api_rest/intro_what_is_rest_api.htm",
       "title": "Salesforce Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T08:16:06.337884Z"
+      "retrieved_at": "2026-07-09T09:15:39.222586Z"
     },
     {
       "field": "buildability_blockers",
-      "url": "https://developer.salesforce.com/docs/atlas.en.api.meta/api/intro_what_is_api.htm",
+      "url": "https://developer.salesforce.com/docs/atlas.en.api_rest.meta/api_rest/intro_what_is_rest_api.htm",
       "title": "Salesforce Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T08:16:06.337884Z"
+      "retrieved_at": "2026-07-09T09:15:39.222586Z"
     }
   ],
   "verification": {
@@ -80,7 +80,7 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T08:16:06.337884Z"
+    "verified_at": "2026-07-09T09:15:39.222586Z"
   },
   "confidence": {
     "score": 95.0

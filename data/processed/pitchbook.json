@@ -19,10 +19,7 @@
     ],
     "api_surface": "Medium",
     "buildability_verdict": "Good",
-    "buildability_blockers": [
-      "Limited documentation access for non-customers",
-      "Potential rate limits on API usage"
-    ]
+    "buildability_blockers": []
   },
   "evidence": [
     {
@@ -30,49 +27,49 @@
       "url": "https://pitchbook.com/api-docs",
       "title": "PitchBook Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:17.094698Z"
+      "retrieved_at": "2026-07-09T09:19:18.770943Z"
     },
     {
       "field": "developer_access",
       "url": "https://pitchbook.com/api-docs",
       "title": "PitchBook Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:17.094698Z"
+      "retrieved_at": "2026-07-09T09:19:18.770943Z"
     },
     {
       "field": "authentication",
       "url": "https://pitchbook.com/api-docs",
       "title": "PitchBook Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:17.094698Z"
+      "retrieved_at": "2026-07-09T09:19:18.770943Z"
     },
     {
       "field": "api_types",
       "url": "https://pitchbook.com/api-docs",
       "title": "PitchBook Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:17.094698Z"
+      "retrieved_at": "2026-07-09T09:19:18.770943Z"
     },
     {
       "field": "api_surface",
       "url": "https://pitchbook.com/api-docs",
       "title": "PitchBook Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:17.094698Z"
+      "retrieved_at": "2026-07-09T09:19:18.770943Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://pitchbook.com/api-docs",
       "title": "PitchBook Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:17.094698Z"
+      "retrieved_at": "2026-07-09T09:19:18.770943Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://pitchbook.com/api-docs",
       "title": "PitchBook Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:17.094698Z"
+      "retrieved_at": "2026-07-09T09:19:18.770943Z"
     }
   ],
   "verification": {
@@ -80,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:51:17.094698Z"
+    "verified_at": "2026-07-09T09:19:18.773317Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 85.0
   },
   "buildability": {
     "verdict": "Good",

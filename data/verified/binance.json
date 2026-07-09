@@ -27,49 +27,49 @@
       "url": "https://binance-docs.github.io/apidocs/spot/en",
       "title": "Binance Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:03.908003Z"
+      "retrieved_at": "2026-07-09T09:19:01.512336Z"
     },
     {
       "field": "developer_access",
       "url": "https://binance-docs.github.io/apidocs/spot/en",
       "title": "Binance Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:03.908003Z"
+      "retrieved_at": "2026-07-09T09:19:01.512336Z"
     },
     {
       "field": "authentication",
       "url": "https://binance-docs.github.io/apidocs/spot/en",
       "title": "Binance Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:03.908003Z"
+      "retrieved_at": "2026-07-09T09:19:01.512336Z"
     },
     {
       "field": "api_types",
       "url": "https://binance-docs.github.io/apidocs/spot/en",
       "title": "Binance Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:03.908003Z"
+      "retrieved_at": "2026-07-09T09:19:01.512336Z"
     },
     {
       "field": "api_surface",
       "url": "https://binance-docs.github.io/apidocs/spot/en",
       "title": "Binance Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:03.908003Z"
+      "retrieved_at": "2026-07-09T09:19:01.512336Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://binance-docs.github.io/apidocs/spot/en",
       "title": "Binance Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:03.908003Z"
+      "retrieved_at": "2026-07-09T09:19:01.512336Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://binance-docs.github.io/apidocs/spot/en",
       "title": "Binance Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:03.908003Z"
+      "retrieved_at": "2026-07-09T09:19:01.512336Z"
     }
   ],
   "verification": {
@@ -77,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:51:03.908999Z"
+    "verified_at": "2026-07-09T09:19:01.513839Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 90.0
   },
   "buildability": {
     "verdict": "Good",

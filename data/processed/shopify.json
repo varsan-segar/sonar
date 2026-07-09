@@ -28,49 +28,49 @@
       "url": "https://shopify.dev/api",
       "title": "Shopify Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:36.557073Z"
+      "retrieved_at": "2026-07-09T09:17:16.392544Z"
     },
     {
       "field": "developer_access",
       "url": "https://shopify.dev/api",
       "title": "Shopify Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:36.557073Z"
+      "retrieved_at": "2026-07-09T09:17:16.392544Z"
     },
     {
       "field": "authentication",
       "url": "https://shopify.dev/api",
       "title": "Shopify Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:36.557073Z"
+      "retrieved_at": "2026-07-09T09:17:16.392544Z"
     },
     {
       "field": "api_types",
       "url": "https://shopify.dev/api",
       "title": "Shopify Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:36.557073Z"
+      "retrieved_at": "2026-07-09T09:17:16.392544Z"
     },
     {
       "field": "api_surface",
       "url": "https://shopify.dev/api",
       "title": "Shopify Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:36.557073Z"
+      "retrieved_at": "2026-07-09T09:17:16.392544Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://shopify.dev/api",
       "title": "Shopify Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:36.557073Z"
+      "retrieved_at": "2026-07-09T09:17:16.392544Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://shopify.dev/api",
       "title": "Shopify Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:36.557073Z"
+      "retrieved_at": "2026-07-09T09:17:16.392544Z"
     }
   ],
   "verification": {
@@ -78,12 +78,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:49:36.558074Z"
+    "verified_at": "2026-07-09T09:17:16.393544Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 95.0
   },
   "buildability": {
     "verdict": "Good",

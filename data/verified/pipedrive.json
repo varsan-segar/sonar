@@ -27,49 +27,49 @@
       "url": "https://developers.pipedrive.com/docs/api/v1",
       "title": "Pipedrive Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T08:16:10.498456Z"
+      "retrieved_at": "2026-07-09T09:15:44.701589Z"
     },
     {
       "field": "developer_access",
       "url": "https://developers.pipedrive.com/docs/api/v1",
       "title": "Pipedrive Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T08:16:10.498456Z"
+      "retrieved_at": "2026-07-09T09:15:44.701589Z"
     },
     {
       "field": "authentication",
       "url": "https://developers.pipedrive.com/docs/api/v1",
       "title": "Pipedrive Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T08:16:10.498456Z"
+      "retrieved_at": "2026-07-09T09:15:44.701589Z"
     },
     {
       "field": "api_types",
       "url": "https://developers.pipedrive.com/docs/api/v1",
       "title": "Pipedrive Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T08:16:10.498456Z"
+      "retrieved_at": "2026-07-09T09:15:44.701589Z"
     },
     {
       "field": "api_surface",
       "url": "https://developers.pipedrive.com/docs/api/v1",
       "title": "Pipedrive Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T08:16:10.498456Z"
+      "retrieved_at": "2026-07-09T09:15:44.701589Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://developers.pipedrive.com/docs/api/v1",
       "title": "Pipedrive Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T08:16:10.498456Z"
+      "retrieved_at": "2026-07-09T09:15:44.701589Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://developers.pipedrive.com/docs/api/v1",
       "title": "Pipedrive Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T08:16:10.498456Z"
+      "retrieved_at": "2026-07-09T09:15:44.701589Z"
     }
   ],
   "verification": {
@@ -77,7 +77,7 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T08:16:10.498456Z"
+    "verified_at": "2026-07-09T09:15:44.702650Z"
   },
   "confidence": {
     "score": 90.0

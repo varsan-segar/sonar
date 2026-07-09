@@ -8,8 +8,8 @@
     }
   ],
   "extracted_data": {
-    "category": "Productivity",
-    "developer_access": "Self Serve",
+    "category": "Finance",
+    "developer_access": "Contact Sales",
     "authentication": [
       "OAuth2",
       "API Key"
@@ -27,49 +27,49 @@
       "url": "https://developer.twenty.com/docs",
       "title": "Twenty Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:21.550734Z"
+      "retrieved_at": "2026-07-09T09:15:49.004833Z"
     },
     {
       "field": "developer_access",
       "url": "https://developer.twenty.com/docs",
       "title": "Twenty Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:21.550734Z"
+      "retrieved_at": "2026-07-09T09:15:49.004833Z"
     },
     {
       "field": "authentication",
       "url": "https://developer.twenty.com/docs",
       "title": "Twenty Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:21.550734Z"
+      "retrieved_at": "2026-07-09T09:15:49.004833Z"
     },
     {
       "field": "api_types",
       "url": "https://developer.twenty.com/docs",
       "title": "Twenty Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:21.550734Z"
+      "retrieved_at": "2026-07-09T09:15:49.004833Z"
     },
     {
       "field": "api_surface",
       "url": "https://developer.twenty.com/docs",
       "title": "Twenty Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:21.550734Z"
+      "retrieved_at": "2026-07-09T09:15:49.004833Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://developer.twenty.com/docs",
       "title": "Twenty Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:21.550734Z"
+      "retrieved_at": "2026-07-09T09:15:49.004833Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://developer.twenty.com/docs",
       "title": "Twenty Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:21.550734Z"
+      "retrieved_at": "2026-07-09T09:15:49.004833Z"
     }
   ],
   "verification": {
@@ -77,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:48:21.550734Z"
+    "verified_at": "2026-07-09T09:15:49.005766Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 85.0
   },
   "buildability": {
     "verdict": "Good",

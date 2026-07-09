@@ -27,49 +27,49 @@
       "url": "https://developer.xero.com/documentation",
       "title": "Xero Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:11.549484Z"
+      "retrieved_at": "2026-07-09T09:19:11.260591Z"
     },
     {
       "field": "developer_access",
       "url": "https://developer.xero.com/documentation",
       "title": "Xero Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:11.549484Z"
+      "retrieved_at": "2026-07-09T09:19:11.260591Z"
     },
     {
       "field": "authentication",
       "url": "https://developer.xero.com/documentation",
       "title": "Xero Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:11.549484Z"
+      "retrieved_at": "2026-07-09T09:19:11.260591Z"
     },
     {
       "field": "api_types",
       "url": "https://developer.xero.com/documentation",
       "title": "Xero Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:11.549484Z"
+      "retrieved_at": "2026-07-09T09:19:11.260591Z"
     },
     {
       "field": "api_surface",
       "url": "https://developer.xero.com/documentation",
       "title": "Xero Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:11.549484Z"
+      "retrieved_at": "2026-07-09T09:19:11.260591Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://developer.xero.com/documentation",
       "title": "Xero Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:11.549484Z"
+      "retrieved_at": "2026-07-09T09:19:11.260591Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://developer.xero.com/documentation",
       "title": "Xero Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:11.549484Z"
+      "retrieved_at": "2026-07-09T09:19:11.260591Z"
     }
   ],
   "verification": {
@@ -77,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:51:11.549484Z"
+    "verified_at": "2026-07-09T09:19:11.260591Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 90.0
   },
   "buildability": {
     "verdict": "Good",

@@ -8,7 +8,7 @@
     }
   ],
   "extracted_data": {
-    "category": "SEO Tools",
+    "category": "Web Scraping",
     "developer_access": "Self Serve",
     "authentication": [
       "API Key"
@@ -26,49 +26,49 @@
       "url": "https://firecrawl.dev/docs/api",
       "title": "Firecrawl Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:06.451070Z"
+      "retrieved_at": "2026-07-09T09:17:54.441449Z"
     },
     {
       "field": "developer_access",
       "url": "https://firecrawl.dev/docs/api",
       "title": "Firecrawl Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:06.451070Z"
+      "retrieved_at": "2026-07-09T09:17:54.441449Z"
     },
     {
       "field": "authentication",
       "url": "https://firecrawl.dev/docs/api",
       "title": "Firecrawl Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:06.451070Z"
+      "retrieved_at": "2026-07-09T09:17:54.441449Z"
     },
     {
       "field": "api_types",
       "url": "https://firecrawl.dev/docs/api",
       "title": "Firecrawl Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:06.451070Z"
+      "retrieved_at": "2026-07-09T09:17:54.441449Z"
     },
     {
       "field": "api_surface",
       "url": "https://firecrawl.dev/docs/api",
       "title": "Firecrawl Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:06.451070Z"
+      "retrieved_at": "2026-07-09T09:17:54.441449Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://firecrawl.dev/docs/api",
       "title": "Firecrawl Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:06.451070Z"
+      "retrieved_at": "2026-07-09T09:17:54.441449Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://firecrawl.dev/docs/api",
       "title": "Firecrawl Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:06.451070Z"
+      "retrieved_at": "2026-07-09T09:17:54.441449Z"
     }
   ],
   "verification": {
@@ -76,12 +76,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:50:06.452069Z"
+    "verified_at": "2026-07-09T09:17:54.443696Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 85.0
   },
   "buildability": {
     "verdict": "Good",

@@ -3,7 +3,7 @@
   "website": "mongodb.com/docs/atlas/api",
   "discovered_urls": [
     {
-      "url": "https://www.mongodb.com/docs/atlas/api",
+      "url": "https://www.mongodb.com/docs/atlas/api/",
       "title": "MongoDB Atlas Developer Documentation"
     }
   ],
@@ -24,52 +24,52 @@
   "evidence": [
     {
       "field": "category",
-      "url": "https://www.mongodb.com/docs/atlas/api",
+      "url": "https://www.mongodb.com/docs/atlas/api/",
       "title": "MongoDB Atlas Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:32.417824Z"
+      "retrieved_at": "2026-07-09T09:18:23.707416Z"
     },
     {
       "field": "developer_access",
-      "url": "https://www.mongodb.com/docs/atlas/api",
+      "url": "https://www.mongodb.com/docs/atlas/api/",
       "title": "MongoDB Atlas Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:32.417824Z"
+      "retrieved_at": "2026-07-09T09:18:23.707416Z"
     },
     {
       "field": "authentication",
-      "url": "https://www.mongodb.com/docs/atlas/api",
+      "url": "https://www.mongodb.com/docs/atlas/api/",
       "title": "MongoDB Atlas Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:32.417824Z"
+      "retrieved_at": "2026-07-09T09:18:23.707416Z"
     },
     {
       "field": "api_types",
-      "url": "https://www.mongodb.com/docs/atlas/api",
+      "url": "https://www.mongodb.com/docs/atlas/api/",
       "title": "MongoDB Atlas Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:32.417824Z"
+      "retrieved_at": "2026-07-09T09:18:23.707416Z"
     },
     {
       "field": "api_surface",
-      "url": "https://www.mongodb.com/docs/atlas/api",
+      "url": "https://www.mongodb.com/docs/atlas/api/",
       "title": "MongoDB Atlas Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:32.417824Z"
+      "retrieved_at": "2026-07-09T09:18:23.707416Z"
     },
     {
       "field": "buildability_verdict",
-      "url": "https://www.mongodb.com/docs/atlas/api",
+      "url": "https://www.mongodb.com/docs/atlas/api/",
       "title": "MongoDB Atlas Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:32.417824Z"
+      "retrieved_at": "2026-07-09T09:18:23.707416Z"
     },
     {
       "field": "buildability_blockers",
-      "url": "https://www.mongodb.com/docs/atlas/api",
+      "url": "https://www.mongodb.com/docs/atlas/api/",
       "title": "MongoDB Atlas Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:32.417824Z"
+      "retrieved_at": "2026-07-09T09:18:23.707416Z"
     }
   ],
   "verification": {
@@ -77,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:50:32.417824Z"
+    "verified_at": "2026-07-09T09:18:23.707949Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 95.0
   },
   "buildability": {
     "verdict": "Good",

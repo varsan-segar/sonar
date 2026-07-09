@@ -27,49 +27,49 @@
       "url": "https://developer.helpscout.com/docs/api/overview/",
       "title": "Help Scout Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:48.654841Z"
+      "retrieved_at": "2026-07-09T09:16:19.414247Z"
     },
     {
       "field": "developer_access",
       "url": "https://developer.helpscout.com/docs/api/overview/",
       "title": "Help Scout Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:48.654841Z"
+      "retrieved_at": "2026-07-09T09:16:19.414247Z"
     },
     {
       "field": "authentication",
       "url": "https://developer.helpscout.com/docs/api/overview/",
       "title": "Help Scout Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:48.654841Z"
+      "retrieved_at": "2026-07-09T09:16:19.414247Z"
     },
     {
       "field": "api_types",
       "url": "https://developer.helpscout.com/docs/api/overview/",
       "title": "Help Scout Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:48.654841Z"
+      "retrieved_at": "2026-07-09T09:16:19.414247Z"
     },
     {
       "field": "api_surface",
       "url": "https://developer.helpscout.com/docs/api/overview/",
       "title": "Help Scout Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:48.654841Z"
+      "retrieved_at": "2026-07-09T09:16:19.414247Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://developer.helpscout.com/docs/api/overview/",
       "title": "Help Scout Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:48.654841Z"
+      "retrieved_at": "2026-07-09T09:16:19.414247Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://developer.helpscout.com/docs/api/overview/",
       "title": "Help Scout Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:48.654841Z"
+      "retrieved_at": "2026-07-09T09:16:19.414247Z"
     }
   ],
   "verification": {
@@ -77,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:48:48.654841Z"
+    "verified_at": "2026-07-09T09:16:19.414247Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 90.0
   },
   "buildability": {
     "verdict": "Good",

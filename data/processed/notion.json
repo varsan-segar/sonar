@@ -3,7 +3,7 @@
   "website": "developers.notion.com",
   "discovered_urls": [
     {
-      "url": "https://developers.notion.com/docs",
+      "url": "https://developers.notion.com",
       "title": "Notion Developer Documentation"
     }
   ],
@@ -24,52 +24,52 @@
   "evidence": [
     {
       "field": "category",
-      "url": "https://developers.notion.com/docs",
+      "url": "https://developers.notion.com",
       "title": "Notion Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:38.398399Z"
+      "retrieved_at": "2026-07-09T09:18:32.224233Z"
     },
     {
       "field": "developer_access",
-      "url": "https://developers.notion.com/docs",
+      "url": "https://developers.notion.com",
       "title": "Notion Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:38.398399Z"
+      "retrieved_at": "2026-07-09T09:18:32.224233Z"
     },
     {
       "field": "authentication",
-      "url": "https://developers.notion.com/docs",
+      "url": "https://developers.notion.com",
       "title": "Notion Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:38.398399Z"
+      "retrieved_at": "2026-07-09T09:18:32.224233Z"
     },
     {
       "field": "api_types",
-      "url": "https://developers.notion.com/docs",
+      "url": "https://developers.notion.com",
       "title": "Notion Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:38.398399Z"
+      "retrieved_at": "2026-07-09T09:18:32.224233Z"
     },
     {
       "field": "api_surface",
-      "url": "https://developers.notion.com/docs",
+      "url": "https://developers.notion.com",
       "title": "Notion Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:38.398399Z"
+      "retrieved_at": "2026-07-09T09:18:32.224233Z"
     },
     {
       "field": "buildability_verdict",
-      "url": "https://developers.notion.com/docs",
+      "url": "https://developers.notion.com",
       "title": "Notion Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:38.398399Z"
+      "retrieved_at": "2026-07-09T09:18:32.224233Z"
     },
     {
       "field": "buildability_blockers",
-      "url": "https://developers.notion.com/docs",
+      "url": "https://developers.notion.com",
       "title": "Notion Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:38.398399Z"
+      "retrieved_at": "2026-07-09T09:18:32.224233Z"
     }
   ],
   "verification": {
@@ -77,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:50:38.398399Z"
+    "verified_at": "2026-07-09T09:18:32.229230Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 90.0
   },
   "buildability": {
     "verdict": "Good",

@@ -19,11 +19,7 @@
     ],
     "api_surface": "Large",
     "buildability_verdict": "Good",
-    "buildability_blockers": [
-      "Complexity of API usage",
-      "Rate limits",
-      "Approval for certain ad types"
-    ]
+    "buildability_blockers": []
   },
   "evidence": [
     {
@@ -31,49 +27,49 @@
       "url": "https://developers.facebook.com/docs/marketing-apis",
       "title": "Meta Ads Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:17.863755Z"
+      "retrieved_at": "2026-07-09T09:16:52.952781Z"
     },
     {
       "field": "developer_access",
       "url": "https://developers.facebook.com/docs/marketing-apis",
       "title": "Meta Ads Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:17.863755Z"
+      "retrieved_at": "2026-07-09T09:16:52.952781Z"
     },
     {
       "field": "authentication",
       "url": "https://developers.facebook.com/docs/marketing-apis",
       "title": "Meta Ads Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:17.863755Z"
+      "retrieved_at": "2026-07-09T09:16:52.952781Z"
     },
     {
       "field": "api_types",
       "url": "https://developers.facebook.com/docs/marketing-apis",
       "title": "Meta Ads Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:17.863755Z"
+      "retrieved_at": "2026-07-09T09:16:52.952781Z"
     },
     {
       "field": "api_surface",
       "url": "https://developers.facebook.com/docs/marketing-apis",
       "title": "Meta Ads Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:17.863755Z"
+      "retrieved_at": "2026-07-09T09:16:52.952781Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://developers.facebook.com/docs/marketing-apis",
       "title": "Meta Ads Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:17.863755Z"
+      "retrieved_at": "2026-07-09T09:16:52.952781Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://developers.facebook.com/docs/marketing-apis",
       "title": "Meta Ads Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:17.863755Z"
+      "retrieved_at": "2026-07-09T09:16:52.952781Z"
     }
   ],
   "verification": {
@@ -81,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:49:17.863755Z"
+    "verified_at": "2026-07-09T09:16:52.953777Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 90.0
   },
   "buildability": {
     "verdict": "Good",

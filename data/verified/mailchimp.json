@@ -17,7 +17,7 @@
     "api_types": [
       "REST"
     ],
-    "api_surface": "Large",
+    "api_surface": "Medium",
     "buildability_verdict": "Good",
     "buildability_blockers": []
   },
@@ -27,49 +27,49 @@
       "url": "https://mailchimp.com/developer/marketing/api/",
       "title": "Mailchimp Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:23.938205Z"
+      "retrieved_at": "2026-07-09T09:17:00.580071Z"
     },
     {
       "field": "developer_access",
       "url": "https://mailchimp.com/developer/marketing/api/",
       "title": "Mailchimp Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:23.938205Z"
+      "retrieved_at": "2026-07-09T09:17:00.580071Z"
     },
     {
       "field": "authentication",
       "url": "https://mailchimp.com/developer/marketing/api/",
       "title": "Mailchimp Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:23.938205Z"
+      "retrieved_at": "2026-07-09T09:17:00.580071Z"
     },
     {
       "field": "api_types",
       "url": "https://mailchimp.com/developer/marketing/api/",
       "title": "Mailchimp Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:23.938205Z"
+      "retrieved_at": "2026-07-09T09:17:00.580071Z"
     },
     {
       "field": "api_surface",
       "url": "https://mailchimp.com/developer/marketing/api/",
       "title": "Mailchimp Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:23.938205Z"
+      "retrieved_at": "2026-07-09T09:17:00.580071Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://mailchimp.com/developer/marketing/api/",
       "title": "Mailchimp Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:23.938205Z"
+      "retrieved_at": "2026-07-09T09:17:00.580071Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://mailchimp.com/developer/marketing/api/",
       "title": "Mailchimp Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:23.938205Z"
+      "retrieved_at": "2026-07-09T09:17:00.580071Z"
     }
   ],
   "verification": {
@@ -77,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:49:23.938205Z"
+    "verified_at": "2026-07-09T09:17:00.581092Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 90.0
   },
   "buildability": {
     "verdict": "Good",

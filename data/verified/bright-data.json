@@ -19,10 +19,7 @@
     ],
     "api_surface": "Large",
     "buildability_verdict": "Good",
-    "buildability_blockers": [
-      "Complexity of data scraping regulations",
-      "Potential need for user consent"
-    ]
+    "buildability_blockers": []
   },
   "evidence": [
     {
@@ -30,49 +27,49 @@
       "url": "https://brightdata.com/docs/api",
       "title": "Bright Data Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:08.453869Z"
+      "retrieved_at": "2026-07-09T09:17:56.688161Z"
     },
     {
       "field": "developer_access",
       "url": "https://brightdata.com/docs/api",
       "title": "Bright Data Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:08.453869Z"
+      "retrieved_at": "2026-07-09T09:17:56.688161Z"
     },
     {
       "field": "authentication",
       "url": "https://brightdata.com/docs/api",
       "title": "Bright Data Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:08.453869Z"
+      "retrieved_at": "2026-07-09T09:17:56.688161Z"
     },
     {
       "field": "api_types",
       "url": "https://brightdata.com/docs/api",
       "title": "Bright Data Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:08.453869Z"
+      "retrieved_at": "2026-07-09T09:17:56.688161Z"
     },
     {
       "field": "api_surface",
       "url": "https://brightdata.com/docs/api",
       "title": "Bright Data Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:08.453869Z"
+      "retrieved_at": "2026-07-09T09:17:56.688161Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://brightdata.com/docs/api",
       "title": "Bright Data Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:08.453869Z"
+      "retrieved_at": "2026-07-09T09:17:56.688161Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://brightdata.com/docs/api",
       "title": "Bright Data Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:08.453869Z"
+      "retrieved_at": "2026-07-09T09:17:56.688161Z"
     }
   ],
   "verification": {
@@ -80,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:50:08.453869Z"
+    "verified_at": "2026-07-09T09:17:56.697185Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 90.0
   },
   "buildability": {
     "verdict": "Good",

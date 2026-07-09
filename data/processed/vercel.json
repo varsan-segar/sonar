@@ -8,7 +8,7 @@
     }
   ],
   "extracted_data": {
-    "category": "Development Platform",
+    "category": "Development Tools",
     "developer_access": "Self Serve",
     "authentication": [
       "OAuth2",
@@ -19,9 +19,7 @@
     ],
     "api_surface": "Medium",
     "buildability_verdict": "Good",
-    "buildability_blockers": [
-      "None"
-    ]
+    "buildability_blockers": []
   },
   "evidence": [
     {
@@ -29,49 +27,49 @@
       "url": "https://vercel.com/docs/rest-api",
       "title": "Vercel Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:19.546721Z"
+      "retrieved_at": "2026-07-09T09:18:09.187931Z"
     },
     {
       "field": "developer_access",
       "url": "https://vercel.com/docs/rest-api",
       "title": "Vercel Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:19.546721Z"
+      "retrieved_at": "2026-07-09T09:18:09.187931Z"
     },
     {
       "field": "authentication",
       "url": "https://vercel.com/docs/rest-api",
       "title": "Vercel Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:19.546721Z"
+      "retrieved_at": "2026-07-09T09:18:09.187931Z"
     },
     {
       "field": "api_types",
       "url": "https://vercel.com/docs/rest-api",
       "title": "Vercel Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:19.546721Z"
+      "retrieved_at": "2026-07-09T09:18:09.187931Z"
     },
     {
       "field": "api_surface",
       "url": "https://vercel.com/docs/rest-api",
       "title": "Vercel Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:19.546721Z"
+      "retrieved_at": "2026-07-09T09:18:09.187931Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://vercel.com/docs/rest-api",
       "title": "Vercel Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:19.546721Z"
+      "retrieved_at": "2026-07-09T09:18:09.187931Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://vercel.com/docs/rest-api",
       "title": "Vercel Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:19.546721Z"
+      "retrieved_at": "2026-07-09T09:18:09.187931Z"
     }
   ],
   "verification": {
@@ -79,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:50:19.546721Z"
+    "verified_at": "2026-07-09T09:18:09.189723Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 90.0
   },
   "buildability": {
     "verdict": "Good",

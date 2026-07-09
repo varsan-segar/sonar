@@ -27,49 +27,49 @@
       "url": "https://help.getharvest.com/api-v2/",
       "title": "Harvest Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:57.967043Z"
+      "retrieved_at": "2026-07-09T09:18:54.347661Z"
     },
     {
       "field": "developer_access",
       "url": "https://help.getharvest.com/api-v2/",
       "title": "Harvest Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:57.967043Z"
+      "retrieved_at": "2026-07-09T09:18:54.347661Z"
     },
     {
       "field": "authentication",
       "url": "https://help.getharvest.com/api-v2/",
       "title": "Harvest Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:57.967043Z"
+      "retrieved_at": "2026-07-09T09:18:54.347661Z"
     },
     {
       "field": "api_types",
       "url": "https://help.getharvest.com/api-v2/",
       "title": "Harvest Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:57.967043Z"
+      "retrieved_at": "2026-07-09T09:18:54.347661Z"
     },
     {
       "field": "api_surface",
       "url": "https://help.getharvest.com/api-v2/",
       "title": "Harvest Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:57.967043Z"
+      "retrieved_at": "2026-07-09T09:18:54.347661Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://help.getharvest.com/api-v2/",
       "title": "Harvest Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:57.967043Z"
+      "retrieved_at": "2026-07-09T09:18:54.347661Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://help.getharvest.com/api-v2/",
       "title": "Harvest Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:57.967043Z"
+      "retrieved_at": "2026-07-09T09:18:54.347661Z"
     }
   ],
   "verification": {
@@ -77,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:50:57.967043Z"
+    "verified_at": "2026-07-09T09:18:54.347661Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 90.0
   },
   "buildability": {
     "verdict": "Good",

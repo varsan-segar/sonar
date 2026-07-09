@@ -15,15 +15,11 @@
       "API Key"
     ],
     "api_types": [
-      "REST",
-      "WebSocket"
+      "REST"
     ],
     "api_surface": "Large",
     "buildability_verdict": "Good",
-    "buildability_blockers": [
-      "Rate limits",
-      "API usage policies"
-    ]
+    "buildability_blockers": []
   },
   "evidence": [
     {
@@ -31,49 +27,49 @@
       "url": "https://discord.com/developers/docs/intro",
       "title": "Discord Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:05.598705Z"
+      "retrieved_at": "2026-07-09T09:16:38.149842Z"
     },
     {
       "field": "developer_access",
       "url": "https://discord.com/developers/docs/intro",
       "title": "Discord Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:05.598705Z"
+      "retrieved_at": "2026-07-09T09:16:38.149842Z"
     },
     {
       "field": "authentication",
       "url": "https://discord.com/developers/docs/intro",
       "title": "Discord Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:05.598705Z"
+      "retrieved_at": "2026-07-09T09:16:38.149842Z"
     },
     {
       "field": "api_types",
       "url": "https://discord.com/developers/docs/intro",
       "title": "Discord Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:05.598705Z"
+      "retrieved_at": "2026-07-09T09:16:38.149842Z"
     },
     {
       "field": "api_surface",
       "url": "https://discord.com/developers/docs/intro",
       "title": "Discord Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:05.598705Z"
+      "retrieved_at": "2026-07-09T09:16:38.149842Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://discord.com/developers/docs/intro",
       "title": "Discord Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:05.598705Z"
+      "retrieved_at": "2026-07-09T09:16:38.149842Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://discord.com/developers/docs/intro",
       "title": "Discord Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:05.598705Z"
+      "retrieved_at": "2026-07-09T09:16:38.149842Z"
     }
   ],
   "verification": {
@@ -81,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:49:05.598705Z"
+    "verified_at": "2026-07-09T09:16:38.155075Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 90.0
   },
   "buildability": {
     "verdict": "Good",

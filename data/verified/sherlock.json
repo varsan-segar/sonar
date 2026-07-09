@@ -16,7 +16,7 @@
     "api_types": [
       "REST"
     ],
-    "api_surface": "Small",
+    "api_surface": "Medium",
     "buildability_verdict": "Good",
     "buildability_blockers": []
   },
@@ -26,49 +26,49 @@
       "url": "https://sherlock-project.github.io/sherlock/",
       "title": "Sherlock Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:10.722580Z"
+      "retrieved_at": "2026-07-09T09:17:59.763383Z"
     },
     {
       "field": "developer_access",
       "url": "https://sherlock-project.github.io/sherlock/",
       "title": "Sherlock Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:10.722580Z"
+      "retrieved_at": "2026-07-09T09:17:59.763383Z"
     },
     {
       "field": "authentication",
       "url": "https://sherlock-project.github.io/sherlock/",
       "title": "Sherlock Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:10.722580Z"
+      "retrieved_at": "2026-07-09T09:17:59.763383Z"
     },
     {
       "field": "api_types",
       "url": "https://sherlock-project.github.io/sherlock/",
       "title": "Sherlock Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:10.722580Z"
+      "retrieved_at": "2026-07-09T09:17:59.763383Z"
     },
     {
       "field": "api_surface",
       "url": "https://sherlock-project.github.io/sherlock/",
       "title": "Sherlock Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:10.722580Z"
+      "retrieved_at": "2026-07-09T09:17:59.763383Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://sherlock-project.github.io/sherlock/",
       "title": "Sherlock Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:10.722580Z"
+      "retrieved_at": "2026-07-09T09:17:59.763383Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://sherlock-project.github.io/sherlock/",
       "title": "Sherlock Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:10.722580Z"
+      "retrieved_at": "2026-07-09T09:17:59.763383Z"
     }
   ],
   "verification": {
@@ -76,12 +76,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:50:10.723161Z"
+    "verified_at": "2026-07-09T09:17:59.765391Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 85.0
   },
   "buildability": {
     "verdict": "Good",

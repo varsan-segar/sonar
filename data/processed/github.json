@@ -28,49 +28,49 @@
       "url": "https://docs.github.com/rest",
       "title": "GitHub Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:16.685910Z"
+      "retrieved_at": "2026-07-09T09:18:06.726417Z"
     },
     {
       "field": "developer_access",
       "url": "https://docs.github.com/rest",
       "title": "GitHub Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:16.685910Z"
+      "retrieved_at": "2026-07-09T09:18:06.726417Z"
     },
     {
       "field": "authentication",
       "url": "https://docs.github.com/rest",
       "title": "GitHub Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:16.685910Z"
+      "retrieved_at": "2026-07-09T09:18:06.726417Z"
     },
     {
       "field": "api_types",
       "url": "https://docs.github.com/rest",
       "title": "GitHub Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:16.685910Z"
+      "retrieved_at": "2026-07-09T09:18:06.726417Z"
     },
     {
       "field": "api_surface",
       "url": "https://docs.github.com/rest",
       "title": "GitHub Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:16.685910Z"
+      "retrieved_at": "2026-07-09T09:18:06.726417Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://docs.github.com/rest",
       "title": "GitHub Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:16.685910Z"
+      "retrieved_at": "2026-07-09T09:18:06.726417Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://docs.github.com/rest",
       "title": "GitHub Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:16.685910Z"
+      "retrieved_at": "2026-07-09T09:18:06.726417Z"
     }
   ],
   "verification": {
@@ -78,12 +78,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:50:16.685910Z"
+    "verified_at": "2026-07-09T09:18:06.731881Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 95.0
   },
   "buildability": {
     "verdict": "Good",

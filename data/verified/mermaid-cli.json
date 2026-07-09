@@ -26,49 +26,49 @@
       "url": "https://mermaid-js.github.io/mermaid-cli/",
       "title": "Mermaid CLI Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:33.373785Z"
+      "retrieved_at": "2026-07-09T09:19:38.475747Z"
     },
     {
       "field": "developer_access",
       "url": "https://mermaid-js.github.io/mermaid-cli/",
       "title": "Mermaid CLI Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:33.373785Z"
+      "retrieved_at": "2026-07-09T09:19:38.475747Z"
     },
     {
       "field": "authentication",
       "url": "https://mermaid-js.github.io/mermaid-cli/",
       "title": "Mermaid CLI Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:33.373785Z"
+      "retrieved_at": "2026-07-09T09:19:38.475747Z"
     },
     {
       "field": "api_types",
       "url": "https://mermaid-js.github.io/mermaid-cli/",
       "title": "Mermaid CLI Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:33.373785Z"
+      "retrieved_at": "2026-07-09T09:19:38.475747Z"
     },
     {
       "field": "api_surface",
       "url": "https://mermaid-js.github.io/mermaid-cli/",
       "title": "Mermaid CLI Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:33.373785Z"
+      "retrieved_at": "2026-07-09T09:19:38.475747Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://mermaid-js.github.io/mermaid-cli/",
       "title": "Mermaid CLI Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:33.373785Z"
+      "retrieved_at": "2026-07-09T09:19:38.475747Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://mermaid-js.github.io/mermaid-cli/",
       "title": "Mermaid CLI Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:33.373785Z"
+      "retrieved_at": "2026-07-09T09:19:38.475747Z"
     }
   ],
   "verification": {
@@ -76,12 +76,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:51:33.374740Z"
+    "verified_at": "2026-07-09T09:19:38.481462Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 85.0
   },
   "buildability": {
     "verdict": "Good",

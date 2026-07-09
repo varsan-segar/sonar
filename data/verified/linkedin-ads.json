@@ -3,7 +3,7 @@
   "website": "learn.microsoft.com/linkedin/marketing",
   "discovered_urls": [
     {
-      "url": "https://learn.microsoft.com/en-us/linkedin/marketing/overview",
+      "url": "https://learn.microsoft.com/en-us/marketing/ads-api/overview",
       "title": "LinkedIn Ads Developer Documentation"
     }
   ],
@@ -19,60 +19,57 @@
     ],
     "api_surface": "Medium",
     "buildability_verdict": "Good",
-    "buildability_blockers": [
-      "Limited rate limits",
-      "Need for LinkedIn account verification"
-    ]
+    "buildability_blockers": []
   },
   "evidence": [
     {
       "field": "category",
-      "url": "https://learn.microsoft.com/en-us/linkedin/marketing/overview",
+      "url": "https://learn.microsoft.com/en-us/marketing/ads-api/overview",
       "title": "LinkedIn Ads Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:20.016390Z"
+      "retrieved_at": "2026-07-09T09:16:55.563111Z"
     },
     {
       "field": "developer_access",
-      "url": "https://learn.microsoft.com/en-us/linkedin/marketing/overview",
+      "url": "https://learn.microsoft.com/en-us/marketing/ads-api/overview",
       "title": "LinkedIn Ads Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:20.016390Z"
+      "retrieved_at": "2026-07-09T09:16:55.563111Z"
     },
     {
       "field": "authentication",
-      "url": "https://learn.microsoft.com/en-us/linkedin/marketing/overview",
+      "url": "https://learn.microsoft.com/en-us/marketing/ads-api/overview",
       "title": "LinkedIn Ads Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:20.016390Z"
+      "retrieved_at": "2026-07-09T09:16:55.563111Z"
     },
     {
       "field": "api_types",
-      "url": "https://learn.microsoft.com/en-us/linkedin/marketing/overview",
+      "url": "https://learn.microsoft.com/en-us/marketing/ads-api/overview",
       "title": "LinkedIn Ads Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:20.016390Z"
+      "retrieved_at": "2026-07-09T09:16:55.563111Z"
     },
     {
       "field": "api_surface",
-      "url": "https://learn.microsoft.com/en-us/linkedin/marketing/overview",
+      "url": "https://learn.microsoft.com/en-us/marketing/ads-api/overview",
       "title": "LinkedIn Ads Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:20.016390Z"
+      "retrieved_at": "2026-07-09T09:16:55.563111Z"
     },
     {
       "field": "buildability_verdict",
-      "url": "https://learn.microsoft.com/en-us/linkedin/marketing/overview",
+      "url": "https://learn.microsoft.com/en-us/marketing/ads-api/overview",
       "title": "LinkedIn Ads Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:20.016390Z"
+      "retrieved_at": "2026-07-09T09:16:55.563111Z"
     },
     {
       "field": "buildability_blockers",
-      "url": "https://learn.microsoft.com/en-us/linkedin/marketing/overview",
+      "url": "https://learn.microsoft.com/en-us/marketing/ads-api/overview",
       "title": "LinkedIn Ads Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:20.016390Z"
+      "retrieved_at": "2026-07-09T09:16:55.563111Z"
     }
   ],
   "verification": {
@@ -80,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:49:20.016390Z"
+    "verified_at": "2026-07-09T09:16:55.564096Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 85.0
   },
   "buildability": {
     "verdict": "Good",

@@ -27,49 +27,49 @@
       "url": "https://docs.sentry.io/api/",
       "title": "Sentry Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:36.205432Z"
+      "retrieved_at": "2026-07-09T09:18:29.871288Z"
     },
     {
       "field": "developer_access",
       "url": "https://docs.sentry.io/api/",
       "title": "Sentry Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:36.205432Z"
+      "retrieved_at": "2026-07-09T09:18:29.871288Z"
     },
     {
       "field": "authentication",
       "url": "https://docs.sentry.io/api/",
       "title": "Sentry Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:36.205432Z"
+      "retrieved_at": "2026-07-09T09:18:29.871288Z"
     },
     {
       "field": "api_types",
       "url": "https://docs.sentry.io/api/",
       "title": "Sentry Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:36.205432Z"
+      "retrieved_at": "2026-07-09T09:18:29.871288Z"
     },
     {
       "field": "api_surface",
       "url": "https://docs.sentry.io/api/",
       "title": "Sentry Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:36.205432Z"
+      "retrieved_at": "2026-07-09T09:18:29.871288Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://docs.sentry.io/api/",
       "title": "Sentry Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:36.205432Z"
+      "retrieved_at": "2026-07-09T09:18:29.871288Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://docs.sentry.io/api/",
       "title": "Sentry Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:36.205432Z"
+      "retrieved_at": "2026-07-09T09:18:29.871288Z"
     }
   ],
   "verification": {
@@ -77,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:50:36.205432Z"
+    "verified_at": "2026-07-09T09:18:29.873950Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 90.0
   },
   "buildability": {
     "verdict": "Good",

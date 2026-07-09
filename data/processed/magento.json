@@ -13,7 +13,7 @@
     "authentication": [
       "OAuth2",
       "API Key",
-      "Basic Auth"
+      "Basic"
     ],
     "api_types": [
       "REST",
@@ -21,10 +21,7 @@
     ],
     "api_surface": "Large",
     "buildability_verdict": "Good",
-    "buildability_blockers": [
-      "Complexity of integration",
-      "Documentation depth"
-    ]
+    "buildability_blockers": []
   },
   "evidence": [
     {
@@ -32,49 +29,49 @@
       "url": "https://developer.adobe.com/commerce/webapi/rest/",
       "title": "Magento Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:44.739970Z"
+      "retrieved_at": "2026-07-09T09:17:26.498362Z"
     },
     {
       "field": "developer_access",
       "url": "https://developer.adobe.com/commerce/webapi/rest/",
       "title": "Magento Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:44.739970Z"
+      "retrieved_at": "2026-07-09T09:17:26.498362Z"
     },
     {
       "field": "authentication",
       "url": "https://developer.adobe.com/commerce/webapi/rest/",
       "title": "Magento Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:44.739970Z"
+      "retrieved_at": "2026-07-09T09:17:26.498362Z"
     },
     {
       "field": "api_types",
       "url": "https://developer.adobe.com/commerce/webapi/rest/",
       "title": "Magento Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:44.739970Z"
+      "retrieved_at": "2026-07-09T09:17:26.498362Z"
     },
     {
       "field": "api_surface",
       "url": "https://developer.adobe.com/commerce/webapi/rest/",
       "title": "Magento Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:44.739970Z"
+      "retrieved_at": "2026-07-09T09:17:26.498362Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://developer.adobe.com/commerce/webapi/rest/",
       "title": "Magento Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:44.739970Z"
+      "retrieved_at": "2026-07-09T09:17:26.498362Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://developer.adobe.com/commerce/webapi/rest/",
       "title": "Magento Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:44.739970Z"
+      "retrieved_at": "2026-07-09T09:17:26.498362Z"
     }
   ],
   "verification": {
@@ -82,12 +79,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:49:44.739970Z"
+    "verified_at": "2026-07-09T09:17:26.499693Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 90.0
   },
   "buildability": {
     "verdict": "Good",

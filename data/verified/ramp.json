@@ -9,7 +9,7 @@
   ],
   "extracted_data": {
     "category": "Finance",
-    "developer_access": "Self Serve",
+    "developer_access": "Contact Sales",
     "authentication": [
       "OAuth2",
       "API Key"
@@ -19,10 +19,7 @@
     ],
     "api_surface": "Medium",
     "buildability_verdict": "Good",
-    "buildability_blockers": [
-      "Limited documentation on certain endpoints",
-      "Potential rate limits on API usage"
-    ]
+    "buildability_blockers": []
   },
   "evidence": [
     {
@@ -30,49 +27,49 @@
       "url": "https://docs.ramp.com/api",
       "title": "Ramp Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:15.140664Z"
+      "retrieved_at": "2026-07-09T09:19:15.687978Z"
     },
     {
       "field": "developer_access",
       "url": "https://docs.ramp.com/api",
       "title": "Ramp Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:15.140664Z"
+      "retrieved_at": "2026-07-09T09:19:15.687978Z"
     },
     {
       "field": "authentication",
       "url": "https://docs.ramp.com/api",
       "title": "Ramp Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:15.140664Z"
+      "retrieved_at": "2026-07-09T09:19:15.687978Z"
     },
     {
       "field": "api_types",
       "url": "https://docs.ramp.com/api",
       "title": "Ramp Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:15.140664Z"
+      "retrieved_at": "2026-07-09T09:19:15.687978Z"
     },
     {
       "field": "api_surface",
       "url": "https://docs.ramp.com/api",
       "title": "Ramp Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:15.140664Z"
+      "retrieved_at": "2026-07-09T09:19:15.687978Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://docs.ramp.com/api",
       "title": "Ramp Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:15.140664Z"
+      "retrieved_at": "2026-07-09T09:19:15.687978Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://docs.ramp.com/api",
       "title": "Ramp Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:15.140664Z"
+      "retrieved_at": "2026-07-09T09:19:15.687978Z"
     }
   ],
   "verification": {
@@ -80,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:51:15.140664Z"
+    "verified_at": "2026-07-09T09:19:15.691253Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 85.0
   },
   "buildability": {
     "verdict": "Good",

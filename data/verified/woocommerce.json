@@ -27,49 +27,49 @@
       "url": "https://woocommerce.com/document/woocommerce-rest-api/",
       "title": "WooCommerce Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:38.526821Z"
+      "retrieved_at": "2026-07-09T09:17:18.995323Z"
     },
     {
       "field": "developer_access",
       "url": "https://woocommerce.com/document/woocommerce-rest-api/",
       "title": "WooCommerce Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:38.526821Z"
+      "retrieved_at": "2026-07-09T09:17:18.995323Z"
     },
     {
       "field": "authentication",
       "url": "https://woocommerce.com/document/woocommerce-rest-api/",
       "title": "WooCommerce Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:38.526821Z"
+      "retrieved_at": "2026-07-09T09:17:18.995323Z"
     },
     {
       "field": "api_types",
       "url": "https://woocommerce.com/document/woocommerce-rest-api/",
       "title": "WooCommerce Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:38.526821Z"
+      "retrieved_at": "2026-07-09T09:17:18.995323Z"
     },
     {
       "field": "api_surface",
       "url": "https://woocommerce.com/document/woocommerce-rest-api/",
       "title": "WooCommerce Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:38.526821Z"
+      "retrieved_at": "2026-07-09T09:17:18.995323Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://woocommerce.com/document/woocommerce-rest-api/",
       "title": "WooCommerce Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:38.526821Z"
+      "retrieved_at": "2026-07-09T09:17:18.995323Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://woocommerce.com/document/woocommerce-rest-api/",
       "title": "WooCommerce Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:38.526821Z"
+      "retrieved_at": "2026-07-09T09:17:18.995323Z"
     }
   ],
   "verification": {
@@ -77,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:49:38.526821Z"
+    "verified_at": "2026-07-09T09:17:18.995849Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 90.0
   },
   "buildability": {
     "verdict": "Good",

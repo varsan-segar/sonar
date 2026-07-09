@@ -19,9 +19,7 @@
     ],
     "api_surface": "Medium",
     "buildability_verdict": "Good",
-    "buildability_blockers": [
-      "None identified"
-    ]
+    "buildability_blockers": []
   },
   "evidence": [
     {
@@ -29,49 +27,49 @@
       "url": "https://smartsheet.redoc.ly/",
       "title": "Smartsheet Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:55.928506Z"
+      "retrieved_at": "2026-07-09T09:18:51.920456Z"
     },
     {
       "field": "developer_access",
       "url": "https://smartsheet.redoc.ly/",
       "title": "Smartsheet Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:55.928506Z"
+      "retrieved_at": "2026-07-09T09:18:51.920456Z"
     },
     {
       "field": "authentication",
       "url": "https://smartsheet.redoc.ly/",
       "title": "Smartsheet Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:55.928506Z"
+      "retrieved_at": "2026-07-09T09:18:51.920456Z"
     },
     {
       "field": "api_types",
       "url": "https://smartsheet.redoc.ly/",
       "title": "Smartsheet Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:55.928506Z"
+      "retrieved_at": "2026-07-09T09:18:51.920456Z"
     },
     {
       "field": "api_surface",
       "url": "https://smartsheet.redoc.ly/",
       "title": "Smartsheet Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:55.928506Z"
+      "retrieved_at": "2026-07-09T09:18:51.920456Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://smartsheet.redoc.ly/",
       "title": "Smartsheet Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:55.928506Z"
+      "retrieved_at": "2026-07-09T09:18:51.920456Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://smartsheet.redoc.ly/",
       "title": "Smartsheet Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:55.928506Z"
+      "retrieved_at": "2026-07-09T09:18:51.920456Z"
     }
   ],
   "verification": {
@@ -79,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:50:55.928506Z"
+    "verified_at": "2026-07-09T09:18:51.925261Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 90.0
   },
   "buildability": {
     "verdict": "Good",

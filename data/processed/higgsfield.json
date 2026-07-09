@@ -3,7 +3,7 @@
   "website": "higgsfield.ai/cli",
   "discovered_urls": [
     {
-      "url": "https://higgsfield.ai/cli/docs",
+      "url": "https://higgsfield.ai/docs/api/",
       "title": "higgsfield Developer Documentation"
     }
   ],
@@ -18,59 +18,57 @@
     ],
     "api_surface": "Medium",
     "buildability_verdict": "Good",
-    "buildability_blockers": [
-      "Limited documentation on advanced features"
-    ]
+    "buildability_blockers": []
   },
   "evidence": [
     {
       "field": "category",
-      "url": "https://higgsfield.ai/cli/docs",
+      "url": "https://higgsfield.ai/docs/api/",
       "title": "higgsfield Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:31.219480Z"
+      "retrieved_at": "2026-07-09T09:19:36.022437Z"
     },
     {
       "field": "developer_access",
-      "url": "https://higgsfield.ai/cli/docs",
+      "url": "https://higgsfield.ai/docs/api/",
       "title": "higgsfield Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:31.219480Z"
+      "retrieved_at": "2026-07-09T09:19:36.022437Z"
     },
     {
       "field": "authentication",
-      "url": "https://higgsfield.ai/cli/docs",
+      "url": "https://higgsfield.ai/docs/api/",
       "title": "higgsfield Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:31.219480Z"
+      "retrieved_at": "2026-07-09T09:19:36.022437Z"
     },
     {
       "field": "api_types",
-      "url": "https://higgsfield.ai/cli/docs",
+      "url": "https://higgsfield.ai/docs/api/",
       "title": "higgsfield Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:31.219480Z"
+      "retrieved_at": "2026-07-09T09:19:36.022437Z"
     },
     {
       "field": "api_surface",
-      "url": "https://higgsfield.ai/cli/docs",
+      "url": "https://higgsfield.ai/docs/api/",
       "title": "higgsfield Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:31.219480Z"
+      "retrieved_at": "2026-07-09T09:19:36.022437Z"
     },
     {
       "field": "buildability_verdict",
-      "url": "https://higgsfield.ai/cli/docs",
+      "url": "https://higgsfield.ai/docs/api/",
       "title": "higgsfield Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:31.219480Z"
+      "retrieved_at": "2026-07-09T09:19:36.022437Z"
     },
     {
       "field": "buildability_blockers",
-      "url": "https://higgsfield.ai/cli/docs",
+      "url": "https://higgsfield.ai/docs/api/",
       "title": "higgsfield Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:31.219480Z"
+      "retrieved_at": "2026-07-09T09:19:36.022437Z"
     }
   ],
   "verification": {
@@ -78,12 +76,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:51:31.219480Z"
+    "verified_at": "2026-07-09T09:19:36.023338Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 85.0
   },
   "buildability": {
     "verdict": "Good",

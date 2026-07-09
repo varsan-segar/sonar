@@ -11,8 +11,8 @@
     "category": "AI/ML",
     "developer_access": "Self Serve",
     "authentication": [
-      "OAuth2",
-      "API Key"
+      "API Key",
+      "OAuth2"
     ],
     "api_types": [
       "REST"
@@ -27,49 +27,49 @@
       "url": "https://docs.devin.ai",
       "title": "Devin Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:29.362529Z"
+      "retrieved_at": "2026-07-09T09:19:33.770542Z"
     },
     {
       "field": "developer_access",
       "url": "https://docs.devin.ai",
       "title": "Devin Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:29.362529Z"
+      "retrieved_at": "2026-07-09T09:19:33.770542Z"
     },
     {
       "field": "authentication",
       "url": "https://docs.devin.ai",
       "title": "Devin Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:29.362529Z"
+      "retrieved_at": "2026-07-09T09:19:33.770542Z"
     },
     {
       "field": "api_types",
       "url": "https://docs.devin.ai",
       "title": "Devin Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:29.362529Z"
+      "retrieved_at": "2026-07-09T09:19:33.770542Z"
     },
     {
       "field": "api_surface",
       "url": "https://docs.devin.ai",
       "title": "Devin Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:29.362529Z"
+      "retrieved_at": "2026-07-09T09:19:33.770542Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://docs.devin.ai",
       "title": "Devin Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:29.362529Z"
+      "retrieved_at": "2026-07-09T09:19:33.770542Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://docs.devin.ai",
       "title": "Devin Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:51:29.362529Z"
+      "retrieved_at": "2026-07-09T09:19:33.770542Z"
     }
   ],
   "verification": {
@@ -77,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:51:29.362529Z"
+    "verified_at": "2026-07-09T09:19:33.772284Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 85.0
   },
   "buildability": {
     "verdict": "Good",

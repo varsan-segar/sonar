@@ -27,49 +27,49 @@
       "url": "https://developer.close.com/",
       "title": "Close Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:27.356078Z"
+      "retrieved_at": "2026-07-09T09:15:55.864208Z"
     },
     {
       "field": "developer_access",
       "url": "https://developer.close.com/",
       "title": "Close Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:27.356078Z"
+      "retrieved_at": "2026-07-09T09:15:55.864208Z"
     },
     {
       "field": "authentication",
       "url": "https://developer.close.com/",
       "title": "Close Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:27.356078Z"
+      "retrieved_at": "2026-07-09T09:15:55.864208Z"
     },
     {
       "field": "api_types",
       "url": "https://developer.close.com/",
       "title": "Close Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:27.356078Z"
+      "retrieved_at": "2026-07-09T09:15:55.864208Z"
     },
     {
       "field": "api_surface",
       "url": "https://developer.close.com/",
       "title": "Close Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:27.356078Z"
+      "retrieved_at": "2026-07-09T09:15:55.864208Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://developer.close.com/",
       "title": "Close Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:27.356078Z"
+      "retrieved_at": "2026-07-09T09:15:55.864208Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://developer.close.com/",
       "title": "Close Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:27.356078Z"
+      "retrieved_at": "2026-07-09T09:15:55.864208Z"
     }
   ],
   "verification": {
@@ -77,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:48:27.356078Z"
+    "verified_at": "2026-07-09T09:15:55.865132Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 90.0
   },
   "buildability": {
     "verdict": "Good",

@@ -27,49 +27,49 @@
       "url": "https://airtable.com/developers/api",
       "title": "Airtable Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:40.461536Z"
+      "retrieved_at": "2026-07-09T09:18:34.580681Z"
     },
     {
       "field": "developer_access",
       "url": "https://airtable.com/developers/api",
       "title": "Airtable Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:40.461536Z"
+      "retrieved_at": "2026-07-09T09:18:34.580681Z"
     },
     {
       "field": "authentication",
       "url": "https://airtable.com/developers/api",
       "title": "Airtable Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:40.461536Z"
+      "retrieved_at": "2026-07-09T09:18:34.580681Z"
     },
     {
       "field": "api_types",
       "url": "https://airtable.com/developers/api",
       "title": "Airtable Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:40.461536Z"
+      "retrieved_at": "2026-07-09T09:18:34.580681Z"
     },
     {
       "field": "api_surface",
       "url": "https://airtable.com/developers/api",
       "title": "Airtable Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:40.461536Z"
+      "retrieved_at": "2026-07-09T09:18:34.580681Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://airtable.com/developers/api",
       "title": "Airtable Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:40.461536Z"
+      "retrieved_at": "2026-07-09T09:18:34.580681Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://airtable.com/developers/api",
       "title": "Airtable Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:40.461536Z"
+      "retrieved_at": "2026-07-09T09:18:34.580681Z"
     }
   ],
   "verification": {
@@ -77,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:50:40.461536Z"
+    "verified_at": "2026-07-09T09:18:34.581323Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 90.0
   },
   "buildability": {
     "verdict": "Good",

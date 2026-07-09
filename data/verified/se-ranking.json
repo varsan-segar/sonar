@@ -26,49 +26,49 @@
       "url": "https://seranking.com/api/docs/",
       "title": "SE Ranking Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:58.699962Z"
+      "retrieved_at": "2026-07-09T09:17:45.534600Z"
     },
     {
       "field": "developer_access",
       "url": "https://seranking.com/api/docs/",
       "title": "SE Ranking Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:58.699962Z"
+      "retrieved_at": "2026-07-09T09:17:45.534600Z"
     },
     {
       "field": "authentication",
       "url": "https://seranking.com/api/docs/",
       "title": "SE Ranking Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:58.699962Z"
+      "retrieved_at": "2026-07-09T09:17:45.534600Z"
     },
     {
       "field": "api_types",
       "url": "https://seranking.com/api/docs/",
       "title": "SE Ranking Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:58.699962Z"
+      "retrieved_at": "2026-07-09T09:17:45.534600Z"
     },
     {
       "field": "api_surface",
       "url": "https://seranking.com/api/docs/",
       "title": "SE Ranking Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:58.699962Z"
+      "retrieved_at": "2026-07-09T09:17:45.534600Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://seranking.com/api/docs/",
       "title": "SE Ranking Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:58.699962Z"
+      "retrieved_at": "2026-07-09T09:17:45.534600Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://seranking.com/api/docs/",
       "title": "SE Ranking Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:58.699962Z"
+      "retrieved_at": "2026-07-09T09:17:45.534600Z"
     }
   ],
   "verification": {
@@ -76,12 +76,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:49:58.699962Z"
+    "verified_at": "2026-07-09T09:17:45.536730Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 90.0
   },
   "buildability": {
     "verdict": "Good",

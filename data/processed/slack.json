@@ -19,9 +19,7 @@
     ],
     "api_surface": "Medium",
     "buildability_verdict": "Good",
-    "buildability_blockers": [
-      "None"
-    ]
+    "buildability_blockers": []
   },
   "evidence": [
     {
@@ -29,49 +27,49 @@
       "url": "https://api.slack.com/docs",
       "title": "Slack Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:54.391297Z"
+      "retrieved_at": "2026-07-09T09:16:26.074159Z"
     },
     {
       "field": "developer_access",
       "url": "https://api.slack.com/docs",
       "title": "Slack Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:54.391297Z"
+      "retrieved_at": "2026-07-09T09:16:26.074159Z"
     },
     {
       "field": "authentication",
       "url": "https://api.slack.com/docs",
       "title": "Slack Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:54.391297Z"
+      "retrieved_at": "2026-07-09T09:16:26.074159Z"
     },
     {
       "field": "api_types",
       "url": "https://api.slack.com/docs",
       "title": "Slack Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:54.391297Z"
+      "retrieved_at": "2026-07-09T09:16:26.074159Z"
     },
     {
       "field": "api_surface",
       "url": "https://api.slack.com/docs",
       "title": "Slack Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:54.391297Z"
+      "retrieved_at": "2026-07-09T09:16:26.074159Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://api.slack.com/docs",
       "title": "Slack Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:54.391297Z"
+      "retrieved_at": "2026-07-09T09:16:26.074159Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://api.slack.com/docs",
       "title": "Slack Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:54.391297Z"
+      "retrieved_at": "2026-07-09T09:16:26.074159Z"
     }
   ],
   "verification": {
@@ -79,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:48:54.391297Z"
+    "verified_at": "2026-07-09T09:16:26.075667Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 90.0
   },
   "buildability": {
     "verdict": "Good",

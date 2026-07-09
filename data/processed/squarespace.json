@@ -27,49 +27,49 @@
       "url": "https://developers.squarespace.com",
       "title": "Squarespace Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:46.710119Z"
+      "retrieved_at": "2026-07-09T09:17:29.148296Z"
     },
     {
       "field": "developer_access",
       "url": "https://developers.squarespace.com",
       "title": "Squarespace Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:46.710119Z"
+      "retrieved_at": "2026-07-09T09:17:29.148296Z"
     },
     {
       "field": "authentication",
       "url": "https://developers.squarespace.com",
       "title": "Squarespace Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:46.710119Z"
+      "retrieved_at": "2026-07-09T09:17:29.148296Z"
     },
     {
       "field": "api_types",
       "url": "https://developers.squarespace.com",
       "title": "Squarespace Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:46.710119Z"
+      "retrieved_at": "2026-07-09T09:17:29.148296Z"
     },
     {
       "field": "api_surface",
       "url": "https://developers.squarespace.com",
       "title": "Squarespace Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:46.710119Z"
+      "retrieved_at": "2026-07-09T09:17:29.148296Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://developers.squarespace.com",
       "title": "Squarespace Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:46.710119Z"
+      "retrieved_at": "2026-07-09T09:17:29.148296Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://developers.squarespace.com",
       "title": "Squarespace Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:46.710119Z"
+      "retrieved_at": "2026-07-09T09:17:29.148296Z"
     }
   ],
   "verification": {
@@ -77,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:49:46.711126Z"
+    "verified_at": "2026-07-09T09:17:29.149774Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 90.0
   },
   "buildability": {
     "verdict": "Good",

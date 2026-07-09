@@ -26,49 +26,49 @@
       "url": "https://systeme.io/developers/api",
       "title": "systeme.io Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:27.758634Z"
+      "retrieved_at": "2026-07-09T09:17:05.691983Z"
     },
     {
       "field": "developer_access",
       "url": "https://systeme.io/developers/api",
       "title": "systeme.io Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:27.758634Z"
+      "retrieved_at": "2026-07-09T09:17:05.691983Z"
     },
     {
       "field": "authentication",
       "url": "https://systeme.io/developers/api",
       "title": "systeme.io Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:27.758634Z"
+      "retrieved_at": "2026-07-09T09:17:05.691983Z"
     },
     {
       "field": "api_types",
       "url": "https://systeme.io/developers/api",
       "title": "systeme.io Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:27.758634Z"
+      "retrieved_at": "2026-07-09T09:17:05.691983Z"
     },
     {
       "field": "api_surface",
       "url": "https://systeme.io/developers/api",
       "title": "systeme.io Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:27.758634Z"
+      "retrieved_at": "2026-07-09T09:17:05.691983Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://systeme.io/developers/api",
       "title": "systeme.io Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:27.758634Z"
+      "retrieved_at": "2026-07-09T09:17:05.691983Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://systeme.io/developers/api",
       "title": "systeme.io Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:49:27.758634Z"
+      "retrieved_at": "2026-07-09T09:17:05.691983Z"
     }
   ],
   "verification": {
@@ -76,12 +76,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:49:27.758634Z"
+    "verified_at": "2026-07-09T09:17:05.693034Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 85.0
   },
   "buildability": {
     "verdict": "Good",

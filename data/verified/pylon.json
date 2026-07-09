@@ -19,10 +19,7 @@
     ],
     "api_surface": "Medium",
     "buildability_verdict": "Good",
-    "buildability_blockers": [
-      "Limited documentation on advanced features",
-      "Rate limiting on API calls"
-    ]
+    "buildability_blockers": []
   },
   "evidence": [
     {
@@ -30,49 +27,49 @@
       "url": "https://usepylon.com/docs/api",
       "title": "Pylon Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:42.508962Z"
+      "retrieved_at": "2026-07-09T09:16:11.893250Z"
     },
     {
       "field": "developer_access",
       "url": "https://usepylon.com/docs/api",
       "title": "Pylon Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:42.508962Z"
+      "retrieved_at": "2026-07-09T09:16:11.893250Z"
     },
     {
       "field": "authentication",
       "url": "https://usepylon.com/docs/api",
       "title": "Pylon Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:42.508962Z"
+      "retrieved_at": "2026-07-09T09:16:11.893250Z"
     },
     {
       "field": "api_types",
       "url": "https://usepylon.com/docs/api",
       "title": "Pylon Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:42.508962Z"
+      "retrieved_at": "2026-07-09T09:16:11.893250Z"
     },
     {
       "field": "api_surface",
       "url": "https://usepylon.com/docs/api",
       "title": "Pylon Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:42.508962Z"
+      "retrieved_at": "2026-07-09T09:16:11.893250Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://usepylon.com/docs/api",
       "title": "Pylon Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:42.508962Z"
+      "retrieved_at": "2026-07-09T09:16:11.893250Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://usepylon.com/docs/api",
       "title": "Pylon Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:48:42.508962Z"
+      "retrieved_at": "2026-07-09T09:16:11.893250Z"
     }
   ],
   "verification": {
@@ -80,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:48:42.508962Z"
+    "verified_at": "2026-07-09T09:16:11.894251Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 85.0
   },
   "buildability": {
     "verdict": "Good",

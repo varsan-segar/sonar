@@ -3,7 +3,7 @@
   "website": "clay.com",
   "discovered_urls": [
     {
-      "url": "https://clay.com/developers",
+      "url": "https://clay.com/developers/docs",
       "title": "Clay Developer Documentation"
     }
   ],
@@ -19,60 +19,57 @@
     ],
     "api_surface": "Medium",
     "buildability_verdict": "Good",
-    "buildability_blockers": [
-      "Limited documentation on advanced features",
-      "Rate limiting on API calls"
-    ]
+    "buildability_blockers": []
   },
   "evidence": [
     {
       "field": "category",
-      "url": "https://clay.com/developers",
+      "url": "https://clay.com/developers/docs",
       "title": "Clay Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:15.032177Z"
+      "retrieved_at": "2026-07-09T09:18:04.445239Z"
     },
     {
       "field": "developer_access",
-      "url": "https://clay.com/developers",
+      "url": "https://clay.com/developers/docs",
       "title": "Clay Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:15.032177Z"
+      "retrieved_at": "2026-07-09T09:18:04.445239Z"
     },
     {
       "field": "authentication",
-      "url": "https://clay.com/developers",
+      "url": "https://clay.com/developers/docs",
       "title": "Clay Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:15.032177Z"
+      "retrieved_at": "2026-07-09T09:18:04.445239Z"
     },
     {
       "field": "api_types",
-      "url": "https://clay.com/developers",
+      "url": "https://clay.com/developers/docs",
       "title": "Clay Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:15.032177Z"
+      "retrieved_at": "2026-07-09T09:18:04.445239Z"
     },
     {
       "field": "api_surface",
-      "url": "https://clay.com/developers",
+      "url": "https://clay.com/developers/docs",
       "title": "Clay Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:15.032177Z"
+      "retrieved_at": "2026-07-09T09:18:04.445239Z"
     },
     {
       "field": "buildability_verdict",
-      "url": "https://clay.com/developers",
+      "url": "https://clay.com/developers/docs",
       "title": "Clay Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:15.032177Z"
+      "retrieved_at": "2026-07-09T09:18:04.445239Z"
     },
     {
       "field": "buildability_blockers",
-      "url": "https://clay.com/developers",
+      "url": "https://clay.com/developers/docs",
       "title": "Clay Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:15.032177Z"
+      "retrieved_at": "2026-07-09T09:18:04.445239Z"
     }
   ],
   "verification": {
@@ -80,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:50:15.033193Z"
+    "verified_at": "2026-07-09T09:18:04.446754Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 85.0
   },
   "buildability": {
     "verdict": "Good",

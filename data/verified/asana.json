@@ -27,49 +27,49 @@
       "url": "https://developers.asana.com/docs",
       "title": "Asana Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:46.726537Z"
+      "retrieved_at": "2026-07-09T09:18:42.010702Z"
     },
     {
       "field": "developer_access",
       "url": "https://developers.asana.com/docs",
       "title": "Asana Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:46.726537Z"
+      "retrieved_at": "2026-07-09T09:18:42.010702Z"
     },
     {
       "field": "authentication",
       "url": "https://developers.asana.com/docs",
       "title": "Asana Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:46.726537Z"
+      "retrieved_at": "2026-07-09T09:18:42.010702Z"
     },
     {
       "field": "api_types",
       "url": "https://developers.asana.com/docs",
       "title": "Asana Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:46.726537Z"
+      "retrieved_at": "2026-07-09T09:18:42.010702Z"
     },
     {
       "field": "api_surface",
       "url": "https://developers.asana.com/docs",
       "title": "Asana Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:46.726537Z"
+      "retrieved_at": "2026-07-09T09:18:42.010702Z"
     },
     {
       "field": "buildability_verdict",
       "url": "https://developers.asana.com/docs",
       "title": "Asana Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:46.726537Z"
+      "retrieved_at": "2026-07-09T09:18:42.010702Z"
     },
     {
       "field": "buildability_blockers",
       "url": "https://developers.asana.com/docs",
       "title": "Asana Developer Documentation",
       "source_type": "Official Docs",
-      "retrieved_at": "2026-07-09T07:50:46.726537Z"
+      "retrieved_at": "2026-07-09T09:18:42.010702Z"
     }
   ],
   "verification": {
@@ -77,12 +77,10 @@
     "checks": {
       "evidence_present": true
     },
-    "verified_at": "2026-07-09T07:50:46.726537Z"
+    "verified_at": "2026-07-09T09:18:42.012145Z"
   },
   "confidence": {
-    "score": 90,
-    "band": "High",
-    "rationale": "Evidence found in official documentation."
+    "score": 90.0
   },
   "buildability": {
     "verdict": "Good",
