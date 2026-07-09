@@ -1,0 +1,317 @@
+{
+  "metadata": {
+    "generated_at": "",
+    "total_apps": 3
+  },
+  "analytics": {
+    "total_applications": 3,
+    "authentication_distribution": {
+      "OAuth2": 3,
+      "API Key": 3,
+      "Basic": 1
+    },
+    "api_distribution": {
+      "REST": 3,
+      "SOAP": 1,
+      "GraphQL": 1
+    },
+    "insights": [
+      {
+        "title": "Dominance of OAuth2 Authentication",
+        "observation": "OAuth2 is the most commonly used authentication method across the analyzed SaaS applications (Salesforce, HubSpot, Pipedrive).",
+        "recommendation": "Encourage developers to adopt OAuth2 for better security and compatibility with modern applications."
+      },
+      {
+        "title": "Self-Serve Access is Predominant",
+        "observation": "All analyzed applications (Salesforce, HubSpot, Pipedrive) offer self-serve access for developers, indicating a trend towards making APIs more accessible without gatekeeping.",
+        "recommendation": "Maintain and enhance self-serve capabilities to empower developers and foster innovation."
+      },
+      {
+        "title": "Lack of Buildability Blockers",
+        "observation": "None of the analyzed applications reported buildability blockers, suggesting a smooth integration experience for developers.",
+        "recommendation": "Continue to monitor and maintain this positive trend to ensure that integration processes remain frictionless."
+      }
+    ],
+    "raw_accuracy": "93.3%",
+    "verified_accuracy": "100.0%",
+    "event_logs": []
+  },
+  "dataset": [
+    {
+      "app_name": "Salesforce",
+      "website": "salesforce.com",
+      "discovered_urls": [
+        {
+          "url": "https://developer.salesforce.com/docs/atlas.en.api.meta/api/intro_what_is_api.htm",
+          "title": "Salesforce Developer Documentation"
+        }
+      ],
+      "extracted_data": {
+        "category": "CRM",
+        "developer_access": "Self Serve",
+        "authentication": [
+          "OAuth2",
+          "API Key",
+          "Basic"
+        ],
+        "api_types": [
+          "REST",
+          "SOAP",
+          "GraphQL"
+        ],
+        "api_surface": "Large",
+        "buildability_verdict": "Good",
+        "buildability_blockers": []
+      },
+      "evidence": [
+        {
+          "field": "category",
+          "url": "https://developer.salesforce.com/docs/atlas.en.api.meta/api/intro_what_is_api.htm",
+          "title": "Salesforce Developer Documentation",
+          "source_type": "Official Docs",
+          "retrieved_at": "2026-07-09T08:16:06.337884Z"
+        },
+        {
+          "field": "developer_access",
+          "url": "https://developer.salesforce.com/docs/atlas.en.api.meta/api/intro_what_is_api.htm",
+          "title": "Salesforce Developer Documentation",
+          "source_type": "Official Docs",
+          "retrieved_at": "2026-07-09T08:16:06.337884Z"
+        },
+        {
+          "field": "authentication",
+          "url": "https://developer.salesforce.com/docs/atlas.en.api.meta/api/intro_what_is_api.htm",
+          "title": "Salesforce Developer Documentation",
+          "source_type": "Official Docs",
+          "retrieved_at": "2026-07-09T08:16:06.337884Z"
+        },
+        {
+          "field": "api_types",
+          "url": "https://developer.salesforce.com/docs/atlas.en.api.meta/api/intro_what_is_api.htm",
+          "title": "Salesforce Developer Documentation",
+          "source_type": "Official Docs",
+          "retrieved_at": "2026-07-09T08:16:06.337884Z"
+        },
+        {
+          "field": "api_surface",
+          "url": "https://developer.salesforce.com/docs/atlas.en.api.meta/api/intro_what_is_api.htm",
+          "title": "Salesforce Developer Documentation",
+          "source_type": "Official Docs",
+          "retrieved_at": "2026-07-09T08:16:06.337884Z"
+        },
+        {
+          "field": "buildability_verdict",
+          "url": "https://developer.salesforce.com/docs/atlas.en.api.meta/api/intro_what_is_api.htm",
+          "title": "Salesforce Developer Documentation",
+          "source_type": "Official Docs",
+          "retrieved_at": "2026-07-09T08:16:06.337884Z"
+        },
+        {
+          "field": "buildability_blockers",
+          "url": "https://developer.salesforce.com/docs/atlas.en.api.meta/api/intro_what_is_api.htm",
+          "title": "Salesforce Developer Documentation",
+          "source_type": "Official Docs",
+          "retrieved_at": "2026-07-09T08:16:06.337884Z"
+        }
+      ],
+      "verification": {
+        "status": "PASS",
+        "checks": {
+          "evidence_present": true
+        },
+        "verified_at": "2026-07-09T08:16:06.337884Z"
+      },
+      "confidence": {
+        "score": 95.0
+      },
+      "buildability": {
+        "verdict": "Good",
+        "score": 100,
+        "blockers": [],
+        "reasoning": "Pipeline verification complete."
+      }
+    },
+    {
+      "app_name": "HubSpot",
+      "website": "hubspot.com",
+      "discovered_urls": [
+        {
+          "url": "https://developers.hubspot.com/docs/api/overview",
+          "title": "HubSpot Developer Documentation"
+        }
+      ],
+      "extracted_data": {
+        "category": "CRM",
+        "developer_access": "Self Serve",
+        "authentication": [
+          "OAuth2",
+          "API Key"
+        ],
+        "api_types": [
+          "REST"
+        ],
+        "api_surface": "Large",
+        "buildability_verdict": "Good",
+        "buildability_blockers": []
+      },
+      "evidence": [
+        {
+          "field": "category",
+          "url": "https://developers.hubspot.com/docs/api/overview",
+          "title": "HubSpot Developer Documentation",
+          "source_type": "Official Docs",
+          "retrieved_at": "2026-07-09T08:16:08.368362Z"
+        },
+        {
+          "field": "developer_access",
+          "url": "https://developers.hubspot.com/docs/api/overview",
+          "title": "HubSpot Developer Documentation",
+          "source_type": "Official Docs",
+          "retrieved_at": "2026-07-09T08:16:08.368362Z"
+        },
+        {
+          "field": "authentication",
+          "url": "https://developers.hubspot.com/docs/api/overview",
+          "title": "HubSpot Developer Documentation",
+          "source_type": "Official Docs",
+          "retrieved_at": "2026-07-09T08:16:08.368362Z"
+        },
+        {
+          "field": "api_types",
+          "url": "https://developers.hubspot.com/docs/api/overview",
+          "title": "HubSpot Developer Documentation",
+          "source_type": "Official Docs",
+          "retrieved_at": "2026-07-09T08:16:08.368362Z"
+        },
+        {
+          "field": "api_surface",
+          "url": "https://developers.hubspot.com/docs/api/overview",
+          "title": "HubSpot Developer Documentation",
+          "source_type": "Official Docs",
+          "retrieved_at": "2026-07-09T08:16:08.368362Z"
+        },
+        {
+          "field": "buildability_verdict",
+          "url": "https://developers.hubspot.com/docs/api/overview",
+          "title": "HubSpot Developer Documentation",
+          "source_type": "Official Docs",
+          "retrieved_at": "2026-07-09T08:16:08.368362Z"
+        },
+        {
+          "field": "buildability_blockers",
+          "url": "https://developers.hubspot.com/docs/api/overview",
+          "title": "HubSpot Developer Documentation",
+          "source_type": "Official Docs",
+          "retrieved_at": "2026-07-09T08:16:08.368362Z"
+        }
+      ],
+      "verification": {
+        "status": "PASS",
+        "checks": {
+          "evidence_present": true
+        },
+        "verified_at": "2026-07-09T08:16:08.368362Z"
+      },
+      "confidence": {
+        "score": 95.0
+      },
+      "buildability": {
+        "verdict": "Good",
+        "score": 100,
+        "blockers": [],
+        "reasoning": "Pipeline verification complete."
+      }
+    },
+    {
+      "app_name": "Pipedrive",
+      "website": "pipedrive.com",
+      "discovered_urls": [
+        {
+          "url": "https://developers.pipedrive.com/docs/api/v1",
+          "title": "Pipedrive Developer Documentation"
+        }
+      ],
+      "extracted_data": {
+        "category": "CRM",
+        "developer_access": "Self Serve",
+        "authentication": [
+          "OAuth2",
+          "API Key"
+        ],
+        "api_types": [
+          "REST"
+        ],
+        "api_surface": "Medium",
+        "buildability_verdict": "Good",
+        "buildability_blockers": []
+      },
+      "evidence": [
+        {
+          "field": "category",
+          "url": "https://developers.pipedrive.com/docs/api/v1",
+          "title": "Pipedrive Developer Documentation",
+          "source_type": "Official Docs",
+          "retrieved_at": "2026-07-09T08:16:10.498456Z"
+        },
+        {
+          "field": "developer_access",
+          "url": "https://developers.pipedrive.com/docs/api/v1",
+          "title": "Pipedrive Developer Documentation",
+          "source_type": "Official Docs",
+          "retrieved_at": "2026-07-09T08:16:10.498456Z"
+        },
+        {
+          "field": "authentication",
+          "url": "https://developers.pipedrive.com/docs/api/v1",
+          "title": "Pipedrive Developer Documentation",
+          "source_type": "Official Docs",
+          "retrieved_at": "2026-07-09T08:16:10.498456Z"
+        },
+        {
+          "field": "api_types",
+          "url": "https://developers.pipedrive.com/docs/api/v1",
+          "title": "Pipedrive Developer Documentation",
+          "source_type": "Official Docs",
+          "retrieved_at": "2026-07-09T08:16:10.498456Z"
+        },
+        {
+          "field": "api_surface",
+          "url": "https://developers.pipedrive.com/docs/api/v1",
+          "title": "Pipedrive Developer Documentation",
+          "source_type": "Official Docs",
+          "retrieved_at": "2026-07-09T08:16:10.498456Z"
+        },
+        {
+          "field": "buildability_verdict",
+          "url": "https://developers.pipedrive.com/docs/api/v1",
+          "title": "Pipedrive Developer Documentation",
+          "source_type": "Official Docs",
+          "retrieved_at": "2026-07-09T08:16:10.498456Z"
+        },
+        {
+          "field": "buildability_blockers",
+          "url": "https://developers.pipedrive.com/docs/api/v1",
+          "title": "Pipedrive Developer Documentation",
+          "source_type": "Official Docs",
+          "retrieved_at": "2026-07-09T08:16:10.498456Z"
+        }
+      ],
+      "verification": {
+        "status": "PASS",
+        "checks": {
+          "evidence_present": true
+        },
+        "verified_at": "2026-07-09T08:16:10.498456Z"
+      },
+      "confidence": {
+        "score": 90.0
+      },
+      "buildability": {
+        "verdict": "Good",
+        "score": 100,
+        "blockers": [],
+        "reasoning": "Pipeline verification complete."
+      }
+    }
+  ]
+}
