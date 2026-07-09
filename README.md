@@ -40,7 +40,11 @@ To execute the multi-agent pipeline and generate the dataset:
 ```bash
 # 1. Set up a virtual environment and install dependencies
 python -m venv .venv
-.\.venv\Scripts\activate
+# On Mac/Linux:
+source .venv/bin/activate
+# On Windows:
+# .\.venv\Scripts\activate
+
 pip install -r requirements.txt
 
 # 2. Populate your API Keys
@@ -67,6 +71,4 @@ Open `http://localhost:3000` in your browser to view the finalized Case Study.
 ## 🔒 Verification & Methodology
 Accuracy is paramount. Sonar explicitly captures both **Raw Accuracy** (initial LLM extraction confidence) and **Verified Accuracy** (post-Sentinel cross-check). In accordance with the project constraints, a strict 10% manual sampling is conducted by a human reviewer to validate the automated Sentinel loop, ensuring the final output is flawlessly trustworthy.
 
----
 
-*Built for the AI Product Ops Intern take-home assignment. All data rendered on the frontend is 100% dynamically computed by the agent pipeline (zero mocked analytics).*
