@@ -15,13 +15,9 @@ import {
 
 export default function CaseStudyPage() {
   const [data, setData] = useState<any>(null);
-  const [theme, setTheme] = useState<"light" | "dark">("dark");
+  const [theme, setTheme] = useState<"light" | "dark">("light");
 
   useEffect(() => {
-    if (typeof window !== "undefined") {
-      const isDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-      setTheme(isDark ? "dark" : "light");
-    }
 
     fetch("/data/sonar_data.json")
       .then((res) => res.json())
