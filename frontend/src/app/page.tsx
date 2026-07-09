@@ -453,7 +453,7 @@ export default function CaseStudyPage() {
                     <span className={`${textMuted} mr-2`}>$</span>
                     python main.py --apps all
                   </div>
-                  <a href="https://github.com/composiohq" target="_blank" className={`${btnPrimary} px-6 py-3.5 rounded-none font-mono text-[11px] font-bold tracking-widest uppercase flex items-center justify-center gap-2 hover:opacity-80 transition-opacity`}>
+                  <a href="https://github.com/varsan-segar/sonar" target="_blank" className={`${btnPrimary} px-6 py-3.5 rounded-none font-mono text-[11px] font-bold tracking-widest uppercase flex items-center justify-center gap-2 hover:opacity-80 transition-opacity`}>
                     View Source <ExternalLink className="w-3.5 h-3.5" />
                   </a>
                 </div>
